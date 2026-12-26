@@ -1,0 +1,46 @@
+name: Błąd w podręczniku
+description: Zgłoś błąd w treści lub działaniu lekcji.
+title: '[Błąd] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: '**To zgłoszenie będzie publiczne.** Nie podawaj danych osobowych, ocen, rozwiązań ani defektów znalezionych w
+      „Biegu Jury”. Prace i pytania indywidualne przekaż prowadzącej prywatnie.'
+- type: input
+  id: miejsce
+  attributes:
+    label: Rozdział lub miejsce w książce
+    description: Podaj tytuł, numer sekcji albo odsyłacz. Dla całej książki wpisz „całość”.
+  validations:
+    required: true
+- type: textarea
+  id: obserwacja
+  attributes:
+    label: Co wymaga poprawy?
+    description: Opisz zauważony problem. Jeśli dotyczy działania lekcji, podaj kroki prowadzące do jego wystąpienia.
+  validations:
+    required: true
+- type: textarea
+  id: oczekiwanie
+  attributes:
+    label: Co powinno się zmienić?
+    description: Możesz podać źródło lub zaproponować poprawkę.
+  validations:
+    required: false
+- type: input
+  id: srodowisko
+  attributes:
+    label: Przeglądarka i system
+    description: Tylko w przypadku problemu technicznego.
+  validations:
+    required: false
+- type: input
+  id: wersja
+  attributes:
+    label: Wersja podręcznika
+    description: Numer znajdziesz w stopce. Popraw go, jeśli korzystasz z innego wydania.
+    value: 0.1 PL
+  validations:
+    required: true
