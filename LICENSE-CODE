@@ -1,0 +1,60 @@
+SQAI 0.1 PL — warunki korzystania z kodu do celów dydaktycznych
+Wersja 1.0 · 2026
+SPDX-License-Identifier: LicenseRef-SQAI-Educational-1.0
+
+1. Zakres
+
+Magdalena A. Tkacz udziela poniższego zezwolenia wyłącznie w zakresie
+przysługujących jej praw i uprawnień do kodu SQAI. Obejmuje ono kod
+przykładów w książce, aplikacji laboratoryjnych (w tym find-a-bug.html),
+testów, skryptów i autorskich elementów obsługi lekcji.
+
+Treści dydaktyczne, w tym pytania i objaśnienia zapisane w plikach kodu,
+podlegają warunkom wskazanym w LICENSE. Komponenty zewnętrzne zachowują
+odrębne licencje wymienione w THIRD_PARTY_NOTICES.md.
+
+2. Zezwolenie
+
+Na całym świecie, na czas trwania praw, nieodpłatnie i niewyłącznie
+zezwala się na pobieranie, przechowywanie, kopiowanie, uruchamianie,
+analizowanie, testowanie i modyfikowanie kodu w celu samodzielnej nauki,
+niekomercyjnych eksperymentów i prowadzenia nieodpłatnych zajęć
+niekomercyjnych. Dozwolone jest korzystanie z interaktywnego podręcznika
+oraz prywatne przekazywanie własnych rozwiązań do oceny.
+
+Na tych samych warunkach można udostępniać kod i jego modyfikacje,
+w tym w internecie, z zachowaniem informacji o pochodzeniu, niniejszych
+warunków i właściwych not licencyjnych. Zmiany należy wyraźnie oznaczyć.
+Wymagane oznaczenie źródła: SQAI, Magdalena A. Tkacz,
+https://github.com/MagTics/sqai. Nie należy sugerować poparcia autorki.
+
+3. Odpłatne kursy i inne zastosowania komercyjne
+
+Zezwolenie nie obejmuje komercyjnego wykorzystania kodu ani włączania go,
+również po modyfikacji, do odpłatnych kursów, szkoleń, warsztatów, zajęć
+lub płatnych platform edukacyjnych. Dotyczy to także prezentowania,
+udostępniania i wykonywania kodu przez organizatora lub prowadzącego
+w ramach takiej usługi. Wymaga to uprzedniej odrębnej zgody uprawnionej
+osoby, niezależnie od statusu organizatora, także gdy jest on uczelnią
+lub organizacją niedziałającą dla zysku.
+
+Zajęcia są odpłatne również wtedy, gdy za udział lub dostęp płaci osoba
+trzecia, np. pracodawca uczestnika, albo gdy zajęcia są częścią płatnego
+pakietu, abonamentu lub programu objętego czesnym. Samo zatrudnienie
+prowadzącego nie przesądza o odpłatności zajęć. Samodzielna nauka
+uczestnika na jego własny użytek pozostaje dozwolona.
+
+4. Granice praw
+
+Warunki nie ograniczają uprawnień wynikających bezpośrednio z prawa
+ani niezależnego tworzenia programów na podstawie tych samych idei i metod.
+Nie zastrzega się praw wyłącznych do elementów, które nie podlegają ochronie.
+Kod ma charakter ćwiczeniowy i może zawierać celowo wprowadzone defekty.
+
+5. Pochodzenie
+
+Formularz find-a-bug.html (Bieg Jury) wygenerowano za pomocą Google Gemini
+według założeń autorki. Przekazany plik zachowano bez zmian. Przy tworzeniu
+i testowaniu pozostałych przykładów oraz mechanizmu lekcji korzystano
+z narzędzi OpenAI. Informacja ta opisuje sposób przygotowania materiałów
+i nie przypisuje autorstwa narzędziom.
