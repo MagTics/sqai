@@ -1,0 +1,923 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
+    "section": "",
+    "text": "Jak korzystać z podręcznika?\nCzy można zaakceptować wersję programu, w której wszystkie testy zakończyły się powodzeniem? Odpowiedź zależy między innymi od tego, czego w ogóle nie sprawdzono. W kolejnych lekcjach zbudujesz argumentację, którą przedstawisz osobie odpowiedzialnej za wydanie programu.",
+    "crumbs": [
+      "Jak korzystać z podręcznika?"
+    ]
+  },
+  {
+    "objectID": "index.html#jak-przejść-od-przykładu-do-samodzielnego-badania",
+    "href": "index.html#jak-przejść-od-przykładu-do-samodzielnego-badania",
+    "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
+    "section": "Jak przejść od przykładu do samodzielnego badania?",
+    "text": "Jak przejść od przykładu do samodzielnego badania?\nW lekcjach poznasz sposób rozwiązania przykładowego problemu. Na końcu książki otrzymasz inne zadanie. Zapisuj, dlaczego dana metoda pasowała do przykładu oraz przy jakich założeniach przestałaby być użyteczna. Te notatki przydadzą się podczas wyboru własnej strategii.\nWyobraź sobie, że dwa programy przetwarzają te same dane. Pierwszy kończy pracę po 10 sekundach, drugi po 4. Który wybierzesz? Zanim rozwiniesz odpowiedź, zapisz jedno pytanie do autorów obu programów.\n\n\n\n\n\n\nWskazówkaCo warto ustalić?\n\n\n\n\n\nCzy oba programy dają poprawny wynik? Czy pomiar obejmuje wczytanie danych? Czy porównano je na tym samym komputerze? Każde z tych pytań może zmienić decyzję.",
+    "crumbs": [
+      "Jak korzystać z podręcznika?"
+    ]
+  },
+  {
+    "objectID": "index.html#cztery-etapy-według-georgea-pólyi",
+    "href": "index.html#cztery-etapy-według-georgea-pólyi",
+    "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
+    "section": "Cztery etapy według George’a Pólyi",
+    "text": "Cztery etapy według George’a Pólyi\n\nZrozum zadanie. Co oznacza „lepszy”? Określ cel, dane, ograniczenia i kryterium poprawności.\nOpracuj plan. Wybierz niewielki przykład o znanym wyniku. Ustal, co zmienisz, a co pozostanie stałe.\nZrealizuj plan. Porównaj wyniki z oczekiwaniami. Zapisz warunki pomiaru, aby ktoś inny mógł powtórzyć próbę.\nSpójrz wstecz. Co mogłoby podważyć wniosek? Czy wybór pozostanie taki sam dla danych sto razy większych?\n\nGdy korzystasz z dokumentacji lub AI, zapisz najpierw własną hipotezę. Sprawdź wersję narzędzia i przetestuj uzyskaną odpowiedź na przykładzie, którego wynik potrafisz ustalić niezależnie.",
+    "crumbs": [
+      "Jak korzystać z podręcznika?"
+    ]
+  },
+  {
+    "objectID": "index.html#jak-przekazać-informację-zwrotną",
+    "href": "index.html#jak-przekazać-informację-zwrotną",
+    "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
+    "section": "Jak przekazać informację zwrotną?",
+    "text": "Jak przekazać informację zwrotną?\nW modelu FUKO wyodrębniamy cztery elementy. Tak można omówić z drugą osobą wynik eksperymentu.\n\nFakty. W tabeli widzę po jednym pomiarze czasu dla każdego programu.\nUczucia. Mam wątpliwości, czy ta różnica jest powtarzalna.\nKonsekwencje. Na podstawie tych danych możemy wybrać program, który tylko raz zadziałał szybciej.\nOczekiwania. Powtórz pomiary w tych samych warunkach i pokaż rozrzut wyników.\n\nSpróbuj teraz sformułować własną informację zwrotną dla osoby, która porównała szybkość programów, ale pominęła sprawdzenie wyników.",
+    "crumbs": [
+      "Jak korzystać z podręcznika?"
+    ]
+  },
+  {
+    "objectID": "index.html#jak-korzystać-z-pomocy",
+    "href": "index.html#jak-korzystać-z-pomocy",
+    "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
+    "section": "Jak korzystać z pomocy?",
+    "text": "Jak korzystać z pomocy?\nNajpierw podejmij próbę. Błąd nie kosztuje punktów. Wcześniejsza podpowiedź obniża pulę o 15 punktów. Po dwóch kolejnych błędach otrzymasz stopniowo dokładniejsze wskazówki. Po trzecim możesz wrócić do teorii, odłożyć zadanie, zrezygnować lub poznać rozwiązanie. Wynik końcowy sprawdzisz na nowych przykładach. Postępy są zapisywane lokalnie w tej przeglądarce.\nInspiracja metodyczna — George Pólya, How to Solve It, części I–III. Spis treści.\nKażda lekcja zawiera krótką samoocenę, dwa zadania z pomocą i dwa nowe pytania bez wskazówek. Wynik tych dwóch pytań daje jedynie orientacyjną informację o opanowaniu materiału. Raport można wydrukować. Wybór rozdziału w spisie treści jest swobodny.\nPobierz komplet plików do laboratoriów\nRozpocznij pierwszą lekcję",
+    "crumbs": [
+      "Jak korzystać z podręcznika?"
+    ]
+  },
+  {
+    "objectID": "po-co.html",
+    "href": "po-co.html",
+    "title": "1  Po co testować oprogramowanie?",
+    "section": "",
+    "text": "1.1 Gdy potwierdzenie nie dociera\nPo zakupie biletu ekran telefonu gaśnie. Podróżna ponawia operację. Na rachunku widzi dwie płatności, w aplikacji jeden bilet. Jak rozstrzygnąć, czy przyczyną jest aplikacja, czy sposób prezentowania operacji przez bank?\nNajpierw odróżnij dwie blokady środków od dwóch rozliczonych obciążeń. Ustal identyfikator zamówienia i sprawdź, czy obie operacje dotyczą tej samej próby zakupu. Bez tych informacji zgłoszenie opisuje obserwację, lecz nie ustala przyczyny.\nBłąd człowieka (error) może wprowadzić do produktu defekt (defect). Gdy w określonych warunkach system zachowa się niezgodnie z oczekiwaniem, obserwujemy awarię (failure). Awaria może polegać również na zwróceniu błędnej kwoty, nawet jeśli program nadal działa.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Po co testować oprogramowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "po-co.html#teoria",
+    "href": "po-co.html#teoria",
+    "title": "1  Po co testować oprogramowanie?",
+    "section": "",
+    "text": "Hipotetyczny przebieg ponowienia zakupu. Przerwanie odpowiedzi nie cofa zapisu.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Po co testować oprogramowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "po-co.html#co-stanowi-podstawę-oceny",
+    "href": "po-co.html#co-stanowi-podstawę-oceny",
+    "title": "1  Po co testować oprogramowanie?",
+    "section": "1.2 Co stanowi podstawę oceny?",
+    "text": "1.2 Co stanowi podstawę oceny?\nWyrocznia testowa (test oracle) pozwala ustalić wynik oczekiwany. Dla biletu przyjmij regułę, że ponowienie zatwierdzonego zamówienia z tym samym identyfikatorem nie powoduje kolejnego obciążenia. Porównaj stan przed ponowieniem i po nim. Sam komunikat „Zakup zakończony” nie wystarcza do oceny.\n\n\n\n\n\n\n\n\nSytuacja\nMożliwy skutek\nCo porównać?\n\n\n\n\nRezerwacja ostatniego miejsca przez dwie osoby\nDwa ważne bilety na jedno miejsce\nPotwierdzenia z listą przydziałów\n\n\nZapis projektu po utracie łączności\nUtrata ostatnich zmian\nTreść po ponownym otwarciu z zapisaną wersją\n\n\nZmiana terminu zajęć\nRóżne godziny w kalendarzu i planie\nOba widoki z zatwierdzonym harmonogramem\n\n\n\nZapewnianie jakości (quality assurance, QA) obejmuje działania budujące zaufanie do procesu wytwarzania, takie jak uzgodnienie zasad obsługi ponowień i przegląd wymagań. Testowanie dostarcza informacji o jakości produktu i ryzyku. Analiza przyczyny i usunięcie defektu to osobne czynności.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Po co testować oprogramowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "po-co.html#jak-zapisać-przypadek-testowy",
+    "href": "po-co.html#jak-zapisać-przypadek-testowy",
+    "title": "1  Po co testować oprogramowanie?",
+    "section": "1.3 Jak zapisać przypadek testowy?",
+    "text": "1.3 Jak zapisać przypadek testowy?\nWarunki początkowe. Zamówienie Z1 zostało opłacone. Rejestr wskazuje jedno rozliczone obciążenie i jeden ważny bilet. Potwierdzenie nie dotarło do aplikacji.\nDziałanie. Ponów zatwierdzenie z tym samym identyfikatorem Z1. Po zakończeniu przetwarzania odczytaj rejestr płatności i listę biletów.\nWynik oczekiwany. Nadal istnieje jedno obciążenie i jeden ważny bilet przypisany do Z1. Wynik uzyskany należy zapisać dopiero po wykonaniu testu.\nWariant kontrolny powinien zmienić jeden warunek. Czy drugie, niezależne zamówienie tej samej osoby na identyczną trasę również powinno zostać pominięte?",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Po co testować oprogramowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "po-co.html#ćwiczenie",
+    "href": "po-co.html#ćwiczenie",
+    "title": "1  Po co testować oprogramowanie?",
+    "section": "1.4 Ćwiczenie",
+    "text": "1.4 Ćwiczenie\nRozpisz dwa przebiegi zakupu. W pierwszym połączenie zostaje przerwane przed zapisem, w drugim po zapisie. W obu przypadkach ponów żądanie. Jakie dane trzeba zachować, aby rozróżnić te przebiegi?",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Po co testować oprogramowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "po-co.html#sprawdź-rozumowanie",
+    "href": "po-co.html#sprawdź-rozumowanie",
+    "title": "1  Po co testować oprogramowanie?",
+    "section": "1.5 Sprawdź rozumowanie",
+    "text": "1.5 Sprawdź rozumowanie",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Po co testować oprogramowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "tester.html",
+    "href": "tester.html",
+    "title": "2  Warsztat testera i zasady testowania",
+    "section": "",
+    "text": "2.1 Jak zakwestionować wynik?\n„U mnie działa” i „u mnie nie działa” mogą być jednocześnie prawdziwe. Jedna osoba otwiera plan w przeglądarce z zapamiętaną strefą czasową, druga korzysta z nowego profilu. Dobry test pozwala wskazać warunki, w których wyniki się różnią.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Warsztat testera i zasady testowania</span>"
+    ]
+  },
+  {
+    "objectID": "tester.html#teoria",
+    "href": "tester.html#teoria",
+    "title": "2  Warsztat testera i zasady testowania",
+    "section": "",
+    "text": "Kompetencja\nDziałanie, które można zaobserwować\n\n\n\n\nDociekliwość\nSformułowanie alternatywnej hipotezy\n\n\nPrecyzja\nZapis wersji, danych, kolejności operacji i wyników\n\n\nMyślenie krytyczne\nPoszukiwanie przypadku podważającego własny wniosek\n\n\nEmpatia\nUwzględnienie osoby korzystającej wyłącznie z klawiatury\n\n\nKomunikacja\nOddzielenie faktów od interpretacji i omówienie skutków bez przypisywania winy",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Warsztat testera i zasady testowania</span>"
+    ]
+  },
+  {
+    "objectID": "tester.html#siedem-zasad-testowania",
+    "href": "tester.html#siedem-zasad-testowania",
+    "title": "2  Warsztat testera i zasady testowania",
+    "section": "2.2 Siedem zasad testowania",
+    "text": "2.2 Siedem zasad testowania\n\nTesty mogą ujawnić defekty. Pomyślny wynik dotyczy sprawdzonych warunków.\nPełne sprawdzenie wszystkich kombinacji zwykle jest niewykonalne. Wybieramy przypadki na podstawie ryzyka.\nWczesne testowanie umożliwia wykrycie sprzeczności jeszcze w wymaganiach.\nDefekty często skupiają się w części systemu. Warto sprawdzić, czy liczba zgłoszeń wynika również z intensywności użytkowania.\nPowtarzany zestaw stopniowo traci zdolność wykrywania nowych defektów. Zachowuje wartość w badaniu regresji.\nDobór testów zależy od kontekstu. Inne skutki ma przerwa w działaniu gry, inne w systemie rezerwacji.\nBrak wykrytych defektów nie zapewnia użyteczności produktu. Plan może być zgodny ze specyfikacją, a mimo to niedostępny dla osoby korzystającej z czytnika ekranu.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Warsztat testera i zasady testowania</span>"
+    ]
+  },
+  {
+    "objectID": "tester.html#ćwiczenie-w-parach",
+    "href": "tester.html#ćwiczenie-w-parach",
+    "title": "2  Warsztat testera i zasady testowania",
+    "section": "2.3 Ćwiczenie w parach",
+    "text": "2.3 Ćwiczenie w parach\nJedna osoba opisuje przypadek „Plan czasem pokazuje złą godzinę”. Druga ma prawo zadać tylko trzy pytania. Wybierz je tak, aby rozróżnić błąd związany ze strefą czasową od wyświetlenia starej wersji planu. Następnie zamieńcie się rolami i przekażcie sobie informację zwrotną według FUKO.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Warsztat testera i zasady testowania</span>"
+    ]
+  },
+  {
+    "objectID": "tester.html#sprawdź-rozumowanie",
+    "href": "tester.html#sprawdź-rozumowanie",
+    "title": "2  Warsztat testera i zasady testowania",
+    "section": "2.4 Sprawdź rozumowanie",
+    "text": "2.4 Sprawdź rozumowanie",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Warsztat testera i zasady testowania</span>"
+    ]
+  },
+  {
+    "objectID": "cykl.html",
+    "href": "cykl.html",
+    "title": "3  Gdzie w cyklu życia jest miejsce na testowanie?",
+    "section": "",
+    "text": "3.1 Ile kosztuje niejednoznaczność?\nSpecyfikacja pozwala anulować bilet „do dnia wyjazdu”. Czy o 8.00 w dniu podróży anulowanie jest jeszcze możliwe? Odpowiedź wpływa na interfejs, obliczenie zwrotu i treść regulaminu. Przed implementacją poproś o rozstrzygnięcie na konkretnym przykładzie.\nCykl życia oprogramowania (software development life cycle, SDLC) obejmuje rozpoznanie potrzeb, wymagania, projektowanie, implementację, wdrożenie, utrzymanie i wycofanie systemu. Model porządkuje zależności między działaniami. Metodyka dodatkowo określa sposoby pracy, odpowiedzialność i praktyki zespołu.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Gdzie w cyklu życia jest miejsce na testowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "cykl.html#modele-wytwarzania",
+    "href": "cykl.html#modele-wytwarzania",
+    "title": "3  Gdzie w cyklu życia jest miejsce na testowanie?",
+    "section": "3.2 Modele wytwarzania",
+    "text": "3.2 Modele wytwarzania\n\n\n\n\n\n\n\n\n\nModel\nGdzie pojawiają się testy?\nKorzyść\nOgraniczenie\n\n\n\n\nKaskadowy (waterfall)\nPrzeglądy dokumentacji w kolejnych fazach, wykonanie testów całego programu po integracji\nJasne punkty odbioru\nPóźna informacja zwrotna z działającej całości\n\n\nV\nKażdy poziom specyfikacji dostarcza podstaw do zaplanowania odpowiadających mu testów\nMożliwość prześledzenia wymagań aż do wyników\nSztywny podział etapów utrudnia częste zmiany\n\n\nW\nRównolegle z wytwarzaniem sprawdza się produkty pośrednie i przygotowuje testy, następnie wykonuje je na dostępnych komponentach\nWczesne wykrywanie wad wymagań i projektu\nKoszt utrzymania powiązań przy zmianach\n\n\nSpiralny\nKażdy obieg obejmuje ustalenie celów, analizę ryzyka, opracowanie i ocenę rozwiązania oraz plan następnego obiegu\nNajpoważniejsze ryzyko można zbadać prototypem\nTrafność decyzji zależy od jakości analizy ryzyka\n\n\nIteracyjno-przyrostowy\nKażdy przyrost podlega testom, wcześniejsze funkcje testom regresji\nSzybka weryfikacja założeń przez użytkowników\nRosnący koszt regresji i utrzymania środowisk\n\n\n\n\n\n\nModel V. Poziome połączenia oznaczają podstawę projektowania testów, nie kolejność wykonania.\n\n\nW modelu W można prześledzić dwa powiązane ciągi działań. Dla regulaminu powstają przykłady akceptacyjne, dla projektu usług scenariusze integracji, dla kodu testy jednostkowe. Już podczas przygotowywania przykładów można wykryć sprzeczność. Wykonanie testów dynamicznych wymaga działającego obiektu.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Gdzie w cyklu życia jest miejsce na testowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "cykl.html#co-zmienia-podejście-zwinne",
+    "href": "cykl.html#co-zmienia-podejście-zwinne",
+    "title": "3  Gdzie w cyklu życia jest miejsce na testowanie?",
+    "section": "3.3 Co zmienia podejście zwinne?",
+    "text": "3.3 Co zmienia podejście zwinne?\nW krótkiej iteracji zespół może wspólnie z przedstawicielem użytkowników zapisać kryteria akceptacji przed implementacją. Dla anulowania biletu ustala trzy przykłady, obejmujące chwilę przed granicą, samą granicę oraz chwilę po niej. Programista i tester uzgadniają sposób kontrolowania zegara w testach. Podczas przeglądu przyrostu użytkownik sprawdza, czy komunikat pozwala mu podjąć decyzję przed upływem terminu.\nW kolejnej iteracji dochodzą bilety międzynarodowe. Które wcześniejsze testy zachowasz, a które musisz uzupełnić o strefę czasową? Określ warunek ukończenia zadania obejmujący zarówno zachowanie systemu, jak i dowody z testów.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Gdzie w cyklu życia jest miejsce na testowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "cykl.html#weryfikacja-i-walidacja",
+    "href": "cykl.html#weryfikacja-i-walidacja",
+    "title": "3  Gdzie w cyklu życia jest miejsce na testowanie?",
+    "section": "3.4 Weryfikacja i walidacja",
+    "text": "3.4 Weryfikacja i walidacja\nWeryfikacja (verification) bada spełnienie określonych wymagań. Walidacja (validation) dotyczy przydatności do zamierzonego zastosowania. Jeżeli regulamin wyznacza granicę o północy, można sprawdzić zgodność programu z tą godziną. Dopiero rozmowa z podróżnymi może ujawnić, że dla nocnych połączeń potrzebują możliwości zwrotu do chwili odjazdu.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Gdzie w cyklu życia jest miejsce na testowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "cykl.html#ćwiczenie",
+    "href": "cykl.html#ćwiczenie",
+    "title": "3  Gdzie w cyklu życia jest miejsce na testowanie?",
+    "section": "3.5 Ćwiczenie",
+    "text": "3.5 Ćwiczenie\nZaproponuj dwa testy granicy czasowej w jednej ustalonej strefie. Potem przyjmij, że strefa urządzenia różni się od strefy stacji. Zdecyduj, które ryzyko zbadasz w pierwszym obiegu spirali.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Gdzie w cyklu życia jest miejsce na testowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "cykl.html#sprawdź-rozumowanie",
+    "href": "cykl.html#sprawdź-rozumowanie",
+    "title": "3  Gdzie w cyklu życia jest miejsce na testowanie?",
+    "section": "3.6 Sprawdź rozumowanie",
+    "text": "3.6 Sprawdź rozumowanie",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Gdzie w cyklu życia jest miejsce na testowanie?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html",
+    "href": "klasyfikacja.html",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "",
+    "text": "4.1 Jeden test, kilka opisów\nPo zmianie cennika sprawdzamy, czy cały system nadal poprawnie nalicza ulgę. Wykonujemy program, obserwujemy kwotę i porównujemy ją z regulaminem. Jest to test dynamiczny, systemowy, funkcjonalny i regresyjny. Dobór danych oparto na specyfikacji, więc zastosowano podejście czarnoskrzynkowe.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html#teoria",
+    "href": "klasyfikacja.html#teoria",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "",
+    "text": "Pytanie\nKryterium\nPrzykłady\n\n\n\n\nCzy wykonujemy badany program?\nSposób badania\nStatyczny przegląd projektu lub analiza kodu, dynamiczne wykonanie testu\n\n\nCo obejmuje test?\nPoziom\nKomponent, integracja komponentów, system, integracja systemów, akceptacja\n\n\nCo oceniamy?\nWłaściwość\nFunkcjonalność, wydajność, dostępność, niezawodność\n\n\nSkąd pochodzą przypadki?\nPodstawa projektu\nSpecyfikacja, struktura wewnętrzna, doświadczenie\n\n\nDlaczego wykonujemy test teraz?\nCel\nOcena podstawowego działania, potwierdzenie poprawki, wykrycie regresji",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html#przykład-pomiaru",
+    "href": "klasyfikacja.html#przykład-pomiaru",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "4.2 Przykład pomiaru",
+    "text": "4.2 Przykład pomiaru\nWykonano 100 wyszukiwań. Dziewięćdziesiąt z nich trwało po 0,5 s, a pozostałe po 5 s. Średni czas wynosi 0,95 s. Czy oznacza to, że co najmniej 95% wyników uzyskano w czasie do 2 s? Policz bezpośrednio, ile prób spełnia ograniczenie.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html#poziomy-i-zakres",
+    "href": "klasyfikacja.html#poziomy-i-zakres",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "4.3 Poziomy i zakres",
+    "text": "4.3 Poziomy i zakres\nTest jednostkowy (unit test) może sprawdzić pojedynczą funkcję obliczającą ulgę. Test integracji komponentów sprawdza przepływ danych między modułami koszyka i cennika. Test systemowy dotyczy całego sklepu. Integracja systemów obejmuje np. wymianę potwierdzeń z zewnętrznym operatorem płatności. Testy akceptacyjne dostarczają podstaw do decyzji o przyjęciu rozwiązania.\nScenariusz od początku do końca (end-to-end, E2E) może objąć wybór połączenia, płatność, wystawienie biletu i jego odczyt przez kontrolera. Zakres procesu trzeba nazwać jawnie. Test jednego formularza w przeglądarce rzadko obejmuje cały proces.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html#jak-dobieramy-dane",
+    "href": "klasyfikacja.html#jak-dobieramy-dane",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "4.4 Jak dobieramy dane?",
+    "text": "4.4 Jak dobieramy dane?\nTechniki czarnoskrzynkowe (black-box) korzystają z opisu zachowania. Białoskrzynkowe (white-box) odwołują się do struktury, np. rozgałęzień w kodzie. W podejściu mieszanym (grey-box) tester może dobrać przypadki na podstawie znajomości pamięci podręcznej, a wyniki ocenić przez publiczny interfejs.\nWymaganie funkcjonalne określa, co system ma zrobić. Wymaganie niefunkcjonalne może określać, że przy 100 równoczesnych użytkownikach co najmniej 95% wyszukiwań ma zakończyć się w ciągu dwóch sekund. Sam pomiar średniej nie rozstrzyga tego warunku.",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html#po-wprowadzeniu-zmiany",
+    "href": "klasyfikacja.html#po-wprowadzeniu-zmiany",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "4.5 Po wprowadzeniu zmiany",
+    "text": "4.5 Po wprowadzeniu zmiany\n\nTest dymny (smoke test) krótko sprawdza podstawowe funkcje wersji, zanim zespół rozpocznie kosztowne badania.\nTest potwierdzający (confirmation testing, również retest) odtwarza przypadek, w którym ujawnił się usuwany defekt.\nTest regresji (regression testing) poszukuje niepożądanych skutków zmiany w uprzednio działających obszarach.\n\nĆwiczenie. Po naprawie naliczania ulgi studenckiej zaproponuj po jednym przykładzie każdej z trzech prób. Czy sprawdzenie ulgi senioralnej może jednocześnie pełnić funkcję testu dymnego?",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "klasyfikacja.html#sprawdź-rozumowanie",
+    "href": "klasyfikacja.html#sprawdź-rozumowanie",
+    "title": "4  Jak opisać test bez mieszania kryteriów?",
+    "section": "4.6 Sprawdź rozumowanie",
+    "text": "4.6 Sprawdź rozumowanie",
+    "crumbs": [
+      "I · Jakość i ryzyko",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Jak opisać test bez mieszania kryteriów?</span>"
+    ]
+  },
+  {
+    "objectID": "01-granice.html",
+    "href": "01-granice.html",
+    "title": "5  Klasy równoważności i wartości brzegowe",
+    "section": "",
+    "text": "5.1 Ile kartek zmieści się w zszywaczu?\nDrukarka przyjmuje do automatycznego zszycia od 2 do 40 kartek. Rozpatrujemy wyłącznie całkowitą liczbę kartek od 1 do 100. Dla jednej kartki program pomija zszywanie, dla zbyt dużego pliku proponuje podział na części. Jak sprawdzić wszystkie trzy zachowania bez wykonywania stu prób?",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Klasy równoważności i wartości brzegowe</span>"
+    ]
+  },
+  {
+    "objectID": "01-granice.html#podział-na-klasy-równoważności",
+    "href": "01-granice.html#podział-na-klasy-równoważności",
+    "title": "5  Klasy równoważności i wartości brzegowe",
+    "section": "5.2 Podział na klasy równoważności",
+    "text": "5.2 Podział na klasy równoważności\nW podziale na klasy równoważności (equivalence partitioning) grupujemy dane, dla których oczekujemy podobnego przetwarzania. Klasy muszą być rozłączne i łącznie wyczerpywać przyjętą dziedzinę.\n\n\n\nLiczba kartek\nPrzedstawiciel\nOczekiwane działanie\n\n\n\n\n1\n1\nPominięcie zszywania\n\n\n2–40\n20\nZszycie\n\n\n41–100\n60\nPropozycja podziału\n\n\n\nPrzyjmijmy, że programista wprowadził warunek n &lt; 40 zamiast n &lt;= 40 dla górnej granicy zszywania. Wszystkie trzy wybrane próby zakończą się zgodnie z oczekiwaniem. Dlaczego?\n\n\n\nDwie zmiany zachowania w uporządkowanej dziedzinie.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Klasy równoważności i wartości brzegowe</span>"
+    ]
+  },
+  {
+    "objectID": "01-granice.html#druga-strategia",
+    "href": "01-granice.html#druga-strategia",
+    "title": "5  Klasy równoważności i wartości brzegowe",
+    "section": "5.3 Druga strategia",
+    "text": "5.3 Druga strategia\nAnaliza wartości brzegowych (boundary value analysis) dotyczy klas uporządkowanych. W wariancie dwuwartościowym wybieramy ostatnią wartość przed zmianą zachowania oraz pierwszą po zmianie. Na granicach między klasami otrzymujemy pary (1, 2) i (40, 41).\n\n\n\nDane\nOczekiwanie\nWynik dla rozważanej pomyłki\n\n\n\n\n1\nPominięcie\nPominięcie\n\n\n2\nZszycie\nZszycie\n\n\n40\nZszycie\nPropozycja podziału\n\n\n41\nPropozycja podziału\nPropozycja podziału\n\n\n\nWartość 40 rozróżnia obie implementacje. Liczba testów wzrosła tylko o jeden względem pierwszej serii, ale zmienił się sposób doboru danych. W tym przykładzie nie badamy danych spoza przyjętej dziedziny.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Klasy równoważności i wartości brzegowe</span>"
+    ]
+  },
+  {
+    "objectID": "01-granice.html#spójrz-wstecz",
+    "href": "01-granice.html#spójrz-wstecz",
+    "title": "5  Klasy równoważności i wartości brzegowe",
+    "section": "5.4 Spójrz wstecz",
+    "text": "5.4 Spójrz wstecz\nCzy w przypadku drukowania dwustronnego liczba stron dokumentu wystarczy do oceny możliwości zszycia? Wskaż założenie, które trzeba uzupełnić, i oblicz liczbę kartek dla 79 stron bez pustych przekładek.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Klasy równoważności i wartości brzegowe</span>"
+    ]
+  },
+  {
+    "objectID": "01-granice.html#sprawdź-rozumowanie",
+    "href": "01-granice.html#sprawdź-rozumowanie",
+    "title": "5  Klasy równoważności i wartości brzegowe",
+    "section": "5.5 Sprawdź rozumowanie",
+    "text": "5.5 Sprawdź rozumowanie",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Klasy równoważności i wartości brzegowe</span>"
+    ]
+  },
+  {
+    "objectID": "decyzje.html",
+    "href": "decyzje.html",
+    "title": "6  Od grafu przyczynowo-skutkowego do tablicy decyzyjnej",
+    "section": "",
+    "text": "6.1 Kiedy klient otrzymuje rabat?\nRabat przysługuje osobie z aktywnym kontem, która ma abonament lub ważny kupon. Obie podstawy mogą wystąpić równocześnie, ale rabat naliczamy tylko raz.\nOznaczmy aktywne konto przez A, abonament przez B, ważny kupon przez C. Skutek R opisuje formuła R = A ∧ (B ∨ C). Operator alternatywy jest tu niewykluczający.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Od grafu przyczynowo-skutkowego do tablicy decyzyjnej</span>"
+    ]
+  },
+  {
+    "objectID": "decyzje.html#teoria",
+    "href": "decyzje.html#teoria",
+    "title": "6  Od grafu przyczynowo-skutkowego do tablicy decyzyjnej",
+    "section": "",
+    "text": "Graf przyczynowo-skutkowy. Wynik alternatywy B i C jest drugim argumentem koniunkcji.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Od grafu przyczynowo-skutkowego do tablicy decyzyjnej</span>"
+    ]
+  },
+  {
+    "objectID": "decyzje.html#jak-skrócić-osiem-reguł",
+    "href": "decyzje.html#jak-skrócić-osiem-reguł",
+    "title": "6  Od grafu przyczynowo-skutkowego do tablicy decyzyjnej",
+    "section": "6.2 Jak skrócić osiem reguł?",
+    "text": "6.2 Jak skrócić osiem reguł?\nDla trzech niezależnych warunków logicznych powstaje osiem kombinacji. Tablica decyzyjna (decision table) poniżej łączy kombinacje, gdy zmiana wartości pominiętego warunku nie zmienia decyzji. Symbol „–” oznacza dowolną wartość logiczną.\n\n\n\nWarunek lub działanie\nR1\nR2\nR3\nR4\n\n\n\n\nA\n0\n1\n1\n1\n\n\nB\n–\n0\n1\n0\n\n\nC\n–\n0\n–\n1\n\n\nPrzyznaj rabat\n0\n0\n1\n1\n\n\nLiczba kombinacji\n4\n1\n2\n1\n\n\n\nAby zweryfikować kompletność, rozwiń każdą kolumnę i sprawdź, czy każda trójka występuje dokładnie raz. Sama suma ośmiu przypadków nie wyklucza jednoczesnego powtórzenia i pominięcia kombinacji.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Od grafu przyczynowo-skutkowego do tablicy decyzyjnej</span>"
+    ]
+  },
+  {
+    "objectID": "decyzje.html#eksperyment",
+    "href": "decyzje.html#eksperyment",
+    "title": "6  Od grafu przyczynowo-skutkowego do tablicy decyzyjnej",
+    "section": "6.3 Eksperyment",
+    "text": "6.3 Eksperyment\nPrzewidź decyzję dla nieaktywnego konta z kuponem. Następnie sprawdź, kiedy pominięcie nawiasów zmienia wynik.\n\n A  B  C\nA ∧ (B ∨ C) = 0 · (A ∧ B) ∨ C = 0\nJedno sprawdzenie na kolumnę nie musi wykryć podwójnego rabatu. Dobierz przypadek, który ujawni taki defekt, i zapisz oczekiwaną kwotę dla ceny 100 zł i rabatu 10%.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Od grafu przyczynowo-skutkowego do tablicy decyzyjnej</span>"
+    ]
+  },
+  {
+    "objectID": "decyzje.html#sprawdź-rozumowanie",
+    "href": "decyzje.html#sprawdź-rozumowanie",
+    "title": "6  Od grafu przyczynowo-skutkowego do tablicy decyzyjnej",
+    "section": "6.4 Sprawdź rozumowanie",
+    "text": "6.4 Sprawdź rozumowanie",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Od grafu przyczynowo-skutkowego do tablicy decyzyjnej</span>"
+    ]
+  },
+  {
+    "objectID": "kombinacje.html",
+    "href": "kombinacje.html",
+    "title": "7  Testowanie kombinatoryczne i tablice ortogonalne",
+    "section": "",
+    "text": "7.1 Czy cztery próby wystarczą?\nAplikacja ma dwa języki (0 — polski, 1 — angielski), dwa motywy (0 — jasny, 1 — ciemny) i dwa sposoby płatności (0 — karta, 1 — przelew). Wszystkie kombinacje są dozwolone. Pełny przegląd wymaga ośmiu konfiguracji.\nTestowanie parami (pairwise testing) wymaga wystąpienia każdej dopuszczalnej pary wartości dla dowolnych dwóch parametrów. Sprawdź najpierw pary język–motyw, a potem dwie pozostałe pary kolumn.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Testowanie kombinatoryczne i tablice ortogonalne</span>"
+    ]
+  },
+  {
+    "objectID": "kombinacje.html#teoria",
+    "href": "kombinacje.html#teoria",
+    "title": "7  Testowanie kombinatoryczne i tablice ortogonalne",
+    "section": "",
+    "text": "Próba\nJęzyk\nMotyw\nPłatność\n\n\n\n\nT1\n0\n0\n0\n\n\nT2\n0\n1\n1\n\n\nT3\n1\n0\n1\n\n\nT4\n1\n1\n0",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Testowanie kombinatoryczne i tablice ortogonalne</span>"
+    ]
+  },
+  {
+    "objectID": "kombinacje.html#pokrycie-i-równomierność",
+    "href": "kombinacje.html#pokrycie-i-równomierność",
+    "title": "7  Testowanie kombinatoryczne i tablice ortogonalne",
+    "section": "7.2 Pokrycie i równomierność",
+    "text": "7.2 Pokrycie i równomierność\nW dowolnych dwóch kolumnach każda z par 00, 01, 10, 11 występuje dokładnie raz. Jest to tablica ortogonalna (orthogonal array) o czterech wierszach, trzech kolumnach, dwóch poziomach i sile 2. Ogólnie dla siły t wymagamy jednakowej liczby wystąpień każdej kombinacji w dowolnych t kolumnach o tych samych liczbach poziomów.\nW tablicy pokrywającej (covering array) wystarczy co najmniej jedno wystąpienie każdej wymaganej kombinacji. Dopisanie drugiej kopii T1 zachowa pokrycie par, lecz naruszy równomierność.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Testowanie kombinatoryczne i tablice ortogonalne</span>"
+    ]
+  },
+  {
+    "objectID": "kombinacje.html#eksperyment-z-usuwaniem-prób",
+    "href": "kombinacje.html#eksperyment-z-usuwaniem-prób",
+    "title": "7  Testowanie kombinatoryczne i tablice ortogonalne",
+    "section": "7.3 Eksperyment z usuwaniem prób",
+    "text": "7.3 Eksperyment z usuwaniem prób\nOdznacz jeden wiersz. Zanim spojrzysz na licznik, przewidź liczbę utraconych par. Następnie przywróć wiersz i dodaj konfigurację 111.\n\n\nJeżeli przycisk płatności znika wyłącznie w angielskiej wersji z ciemnym motywem i przelewem, pierwotny zestaw ominie defekt. Wybór siły pokrycia jest decyzją opartą na ryzyku. Przy ograniczeniach między parametrami należy najpierw określić wykonalne konfiguracje, a po usunięciu niedozwolonych wierszy ponownie obliczyć pokrycie.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Testowanie kombinatoryczne i tablice ortogonalne</span>"
+    ]
+  },
+  {
+    "objectID": "kombinacje.html#sprawdź-rozumowanie",
+    "href": "kombinacje.html#sprawdź-rozumowanie",
+    "title": "7  Testowanie kombinatoryczne i tablice ortogonalne",
+    "section": "7.4 Sprawdź rozumowanie",
+    "text": "7.4 Sprawdź rozumowanie",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Testowanie kombinatoryczne i tablice ortogonalne</span>"
+    ]
+  },
+  {
+    "objectID": "struktura.html",
+    "href": "struktura.html",
+    "title": "8  Pokrycie kodu i testowanie przejść między stanami",
+    "section": "",
+    "text": "8.1 Co oznacza wynik 100%?\nPoniższa funkcja zwraca opłatę w złotych. Zgodnie z wymaganiem abonent podróżuje bez opłaty. Pozostali płacą 12 zł.\nTest dla abonenta wykonuje wszystkie instrukcje ciała funkcji. Nie sprawdza wyniku dla osoby bez abonamentu. W uproszczonym grafie decyzji rozpatrujemy dwie gałęzie warunku. Pokrycie instrukcji wynosi 100%, a pokrycie tych dwóch gałęzi wynosi 50%.\nPokrycie obliczamy jako stosunek liczby wykonanych elementów do liczby wszystkich rozpatrywanych elementów danego rodzaju. Wynik wymaga określenia kryterium i zakresu. Pokrycie wykonania nie informuje, czy test sprawdził zwróconą kwotę.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Pokrycie kodu i testowanie przejść między stanami</span>"
+    ]
+  },
+  {
+    "objectID": "struktura.html#teoria",
+    "href": "struktura.html#teoria",
+    "title": "8  Pokrycie kodu i testowanie przejść między stanami",
+    "section": "",
+    "text": "def oplata(abonent):\n    kwota = 12\n    if abonent:\n        kwota = 0\n    return kwota\n\n\n\n\nDwa przebiegi obliczenia opłaty. Jedna ścieżka pomija zerowanie kwoty.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Pokrycie kodu i testowanie przejść między stanami</span>"
+    ]
+  },
+  {
+    "objectID": "struktura.html#gdy-wynik-zależy-od-historii",
+    "href": "struktura.html#gdy-wynik-zależy-od-historii",
+    "title": "8  Pokrycie kodu i testowanie przejść między stanami",
+    "section": "8.2 Gdy wynik zależy od historii",
+    "text": "8.2 Gdy wynik zależy od historii\nTestowanie przejść między stanami (state transition testing) może wynikać ze specyfikacji, nawet jeżeli nie znamy kodu. W uproszczonym systemie bilet ma trzy stany. Nie zezwalamy na ponowne użycie ani zwrot wykorzystanego biletu.\n\n\n\nStan przed operacją\nZdarzenie\nOczekiwanie\n\n\n\n\nWażny\nKontrola\nWykorzystany\n\n\nWażny\nZwrot\nZwrócony\n\n\nWykorzystany\nKontrola lub zwrot\nOdmowa i brak zmiany stanu\n\n\nZwrócony\nKontrola lub zwrot\nOdmowa i brak zmiany stanu\n\n\n\nZaprojektuj dwa ciągi zdarzeń rozpoczynające się od dwóch różnych ważnych biletów. Czy można pokryć tabelę jednym biletem bez przywracania stanu początkowego? Uzasadnij odpowiedź, uwzględniając oba zdarzenia w każdym wierszu zbiorczym.",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Pokrycie kodu i testowanie przejść między stanami</span>"
+    ]
+  },
+  {
+    "objectID": "struktura.html#sprawdź-rozumowanie",
+    "href": "struktura.html#sprawdź-rozumowanie",
+    "title": "8  Pokrycie kodu i testowanie przejść między stanami",
+    "section": "8.3 Sprawdź rozumowanie",
+    "text": "8.3 Sprawdź rozumowanie",
+    "crumbs": [
+      "II · Projektowanie testów",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Pokrycie kodu i testowanie przejść między stanami</span>"
+    ]
+  },
+  {
+    "objectID": "gui.html",
+    "href": "gui.html",
+    "title": "9  Testowanie graficznego interfejsu użytkownika",
+    "section": "",
+    "text": "9.1 Czy wynik odpowiada bieżącym danym?\nW edytorze zdjęć użytkownik ustala szerokość obrazu. Po zaznaczeniu opcji zachowania proporcji zmiana szerokości ma automatycznie zmieniać wysokość. Obraz początkowy ma wymiary 1200 × 800 pikseli.\nZanim wykonasz próbę, oblicz wysokość dla szerokości 600 pikseli. Oczekiwany stosunek szerokości do wysokości wynosi 3 do 2. Wynik można więc wyprowadzić z danych źródłowych, niezależnie od wskazania interfejsu.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Testowanie graficznego interfejsu użytkownika</span>"
+    ]
+  },
+  {
+    "objectID": "gui.html#przykład-protokołu",
+    "href": "gui.html#przykład-protokołu",
+    "title": "9  Testowanie graficznego interfejsu użytkownika",
+    "section": "9.2 Przykład protokołu",
+    "text": "9.2 Przykład protokołu\n\n\n\n\n\n\n\n\nKrok\nDziałanie\nOczekiwanie\n\n\n\n\n1\nWłącz zachowanie proporcji\nOpcja zaznaczona, wymiary bez zmian\n\n\n2\nZmień szerokość na 600 pikseli i zatwierdź\nWysokość 400 pikseli\n\n\n3\nWyłącz zachowanie proporcji\nWymiary pozostają bez zmian\n\n\n4\nPrzywróć szerokość 1200 pikseli\nWysokość pozostaje równa 400 pikseli\n\n\n\nZałóżmy, że po kroku 4 edytor pokazuje wysokość 800 pikseli. Czy sam zrzut ekranu z końcowymi wymiarami wystarczy do odtworzenia problemu? Ten sam rezultat byłby poprawny, gdyby opcja pozostawała zaznaczona.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Testowanie graficznego interfejsu użytkownika</span>"
+    ]
+  },
+  {
+    "objectID": "gui.html#zgłoszenie-i-ocena-skutków",
+    "href": "gui.html#zgłoszenie-i-ocena-skutków",
+    "title": "9  Testowanie graficznego interfejsu użytkownika",
+    "section": "9.3 Zgłoszenie i ocena skutków",
+    "text": "9.3 Zgłoszenie i ocena skutków\nTytuł. Po wyłączeniu zachowania proporcji edytor nadal przelicza wysokość obrazu.\nW zgłoszeniu zapisz wersję, środowisko, warunki początkowe, działania, oczekiwanie i wynik. Powtórz próbę po ponownym uruchomieniu. Sprawdź również, czy zapisany obraz rzeczywiście ma wymiary widoczne na ekranie. Pozwala to odróżnić skutek dotyczący prezentacji od zmiany pliku.\nDotkliwość (severity) określa skutki defektu, priorytet (priority) wyraża pilność jego usunięcia. Porównaj znaczenie tej rozbieżności dla osoby edytującej pojedynczą fotografię i dla studia przygotowującego serię zdjęć do druku.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Testowanie graficznego interfejsu użytkownika</span>"
+    ]
+  },
+  {
+    "objectID": "gui.html#ćwiczenie",
+    "href": "gui.html#ćwiczenie",
+    "title": "9  Testowanie graficznego interfejsu użytkownika",
+    "section": "9.4 Ćwiczenie",
+    "text": "9.4 Ćwiczenie\nPowtórz projekt próby dla obrazu pionowego. Zaplanuj również wykonanie czynności wyłącznie klawiaturą. Określ, jak zaobserwujesz położenie fokusu i dostępność poleceń.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Testowanie graficznego interfejsu użytkownika</span>"
+    ]
+  },
+  {
+    "objectID": "gui.html#sprawdź-rozumowanie",
+    "href": "gui.html#sprawdź-rozumowanie",
+    "title": "9  Testowanie graficznego interfejsu użytkownika",
+    "section": "9.5 Sprawdź rozumowanie",
+    "text": "9.5 Sprawdź rozumowanie",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Testowanie graficznego interfejsu użytkownika</span>"
+    ]
+  },
+  {
+    "objectID": "web.html",
+    "href": "web.html",
+    "title": "10  Automatyzacja testów przeglądarkowych",
+    "section": "",
+    "text": "10.1 Co właściwie potwierdza nagranie?\nNarzędzie może poprawnie powtórzyć wszystkie kliknięcia i nie wykryć błędnej ceny. Asercja (assertion) określa warunek, który musi być spełniony. W drukarni arkusz standardowy kosztuje 5 zł, artystyczny 7 zł. Wybierz 10 arkuszy. Zmień rodzaj papieru i wróć do poprzedniego wyboru. Oczekuj kolejno 50, 70 i 50 zł.\nRozpakuj pliki ćwiczeniowe. W katalogu laboratorium uruchom python -m http.server 8000 --bind 127.0.0.1. W systemie Windows można użyć py zamiast python. Otwórz kalkulator druku. Po zajęciach zatrzymaj serwer klawiszami Ctrl+C.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Automatyzacja testów przeglądarkowych</span>"
+    ]
+  },
+  {
+    "objectID": "web.html#katalon-studio",
+    "href": "web.html#katalon-studio",
+    "title": "10  Automatyzacja testów przeglądarkowych",
+    "section": "10.2 Katalon Studio",
+    "text": "10.2 Katalon Studio\n\nUtwórz projekt do testowania aplikacji internetowej. Otwórz adres http://127.0.0.1:8000/druk.html w narzędziu Spy Web. Zapisz trzy obiekty w katalogu Druk repozytorium obiektów (Object Repository).\nNadaj im nazwy Arkusze, Papier i Kwota. Ustaw selektory CSS odpowiednio na #sheets, #paper i #feeDisplay. Sprawdź, czy każdy wskazuje dokładnie jeden element.\nZarejestruj zmianę liczby arkuszy i rodzaju papieru albo użyj poniższego skryptu w widoku Script. Jeśli środowisko dodało już wskazane importy, pomiń ich powtórzenie. Po każdym wyborze porównaj tekst z kwotą oczekiwaną.\n\nimport com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI\nimport static com.kms.katalon.core.testobject.ObjectRepository.findTestObject\n\nWebUI.openBrowser('')\ntry {\n    WebUI.navigateToUrl('http://127.0.0.1:8000/druk.html')\n    WebUI.setText(findTestObject('Druk/Arkusze'), '10')\n    def papier = findTestObject('Druk/Papier')\n    def kwota = findTestObject('Druk/Kwota')\n    WebUI.verifyElementText(kwota, '50 zł')\n    WebUI.selectOptionByValue(papier, 'art', false)\n    WebUI.verifyElementText(kwota, '70 zł')\n    WebUI.selectOptionByValue(papier, 'basic', false)\n    WebUI.verifyElementText(kwota, '50 zł')\n} finally {\n    WebUI.closeBrowser()\n}",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Automatyzacja testów przeglądarkowych</span>"
+    ]
+  },
+  {
+    "objectID": "web.html#selenium-webdriver-i-python",
+    "href": "web.html#selenium-webdriver-i-python",
+    "title": "10  Automatyzacja testów przeglądarkowych",
+    "section": "10.3 Selenium WebDriver i Python",
+    "text": "10.3 Selenium WebDriver i Python\nZainstaluj Chrome oraz Python 3. W osobnym środowisku wykonaj python -m pip install selenium. Przy pierwszym uruchomieniu automatyczne przygotowanie sterownika może wymagać dostępu do sieci. Pobierz skrypt i w drugim terminalu wykonaj python test_gui.py bez opcji optymalizacji.\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import Select, WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\nwith webdriver.Chrome() as driver:\n    driver.get(\"http://127.0.0.1:8000/druk.html\")\n    arkusze = driver.find_element(By.ID, \"sheets\")\n    arkusze.send_keys(\"10\")\n    papier = Select(driver.find_element(By.ID, \"paper\"))\n    for kod, kwota in [(\"basic\", 50), (\"art\", 70), (\"basic\", 50)]:\n        papier.select_by_value(kod)\n        cel = (By.ID, \"feeDisplay\")\n        WebDriverWait(driver, 5).until(\n            EC.text_to_be_present_in_element(cel, f\"{kwota} zł\")\n        )\n        wynik = driver.find_element(*cel).text.strip()\n        assert wynik == f\"{kwota} zł\", (kod, wynik)\n        print(kod, wynik)\nSelect obsługuje listę wyboru. WebDriverWait oczekuje na zmianę widoku do pięciu sekund. Warunek oczekiwania bada obecność fragmentu tekstu, więc dodatkowa asercja porównuje cały napis. Przykładowo „150 zł” zawiera „50 zł”, ale kwoty są różne.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Automatyzacja testów przeglądarkowych</span>"
+    ]
+  },
+  {
+    "objectID": "web.html#próba-kontrolna",
+    "href": "web.html#próba-kontrolna",
+    "title": "10  Automatyzacja testów przeglądarkowych",
+    "section": "10.4 Próba kontrolna",
+    "text": "10.4 Próba kontrolna\nW kopii testu zmień jedną kwotę oczekiwaną na 71 zł. Sprawdź, w którym miejscu test przerwie działanie. Przywróć poprawne oczekiwanie. Rozszerz zestaw o inną liczbę arkuszy. Alternatywnie użyj Playwright z lokalizatorami opartymi na etykietach albo Cypress z asercjami dotyczącymi zawartości elementu.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Automatyzacja testów przeglądarkowych</span>"
+    ]
+  },
+  {
+    "objectID": "web.html#sprawdź-rozumowanie",
+    "href": "web.html#sprawdź-rozumowanie",
+    "title": "10  Automatyzacja testów przeglądarkowych",
+    "section": "10.5 Sprawdź rozumowanie",
+    "text": "10.5 Sprawdź rozumowanie",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Automatyzacja testów przeglądarkowych</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html",
+    "href": "tdd.html",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "",
+    "text": "11.1 Od regulaminu do pierwszego testu\nWytwarzanie sterowane testami (test-driven development, TDD) polega na powtarzaniu krótkiego cyklu. Najpierw zapisujemy przykład wymaganego zachowania i obserwujemy niepowodzenie testu. Następnie tworzymy wystarczającą implementację. Po uzyskaniu poprawnego wyniku porządkujemy kod i ponawiamy testy.\nOrganizator warsztatów pobiera 30 zł od osoby. Jeżeli grupa zamawia materiały, każda osoba dopłaca 10 zł. Parametr osoby musi być dodatnią liczbą całkowitą. W przeciwnym razie funkcja zgłasza ValueError. Przyjmij, że argument materialy jest zawsze wartością logiczną.\nPobierz pakiet ćwiczeniowy. Podkatalogi przyklady/tdd/1 do przyklady/tdd/5 zawierają kolejne etapy. Najpierw wykonaj każdy krok samodzielnie, a następnie porównaj rezultat z odpowiednim katalogiem.\nW pustym katalogu utwórz pliki wpisowe.py i test_wpisowe.py. Po każdym kroku wykonaj w tym samym katalogu python -m unittest -v. Potrzebny jest jedynie Python 3.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#teoria",
+    "href": "tdd.html#teoria",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "",
+    "text": "Cykl TDD. Kolejne wymaganie rozpoczyna nową iterację.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#krok-1.-niepowodzenie-z-właściwej-przyczyny",
+    "href": "tdd.html#krok-1.-niepowodzenie-z-właściwej-przyczyny",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "11.2 Krok 1. Niepowodzenie z właściwej przyczyny",
+    "text": "11.2 Krok 1. Niepowodzenie z właściwej przyczyny\nWpisz do test_wpisowe.py następujący test.\nimport unittest\nfrom wpisowe import wpisowe\n\nclass TestWpisowe(unittest.TestCase):\n    def test_jedna_osoba(self):\n        self.assertEqual(wpisowe(1, False), 30)\nW pliku wpisowe.py przygotuj tymczasową funkcję.\ndef wpisowe(osoby, materialy):\n    return None\nUruchom test. Oczekuj różnicy między None i 30. Komunikat ModuleNotFoundError oznacza problem z odnalezieniem modułu. Nie potwierdza, że test sprawdził kwotę.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#krok-2.-najmniejsza-zmiana",
+    "href": "tdd.html#krok-2.-najmniejsza-zmiana",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "11.3 Krok 2. Najmniejsza zmiana",
+    "text": "11.3 Krok 2. Najmniejsza zmiana\nZastąp zawartość wpisowe.py poniższym kodem.\ndef wpisowe(osoby, materialy):\n    return 30\nPierwszy test powinien się powieść. Wskaż dane, które ujawnią ograniczenie tej implementacji, zanim przejdziesz dalej.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#krok-3.-rozszerzenie-wymagań",
+    "href": "tdd.html#krok-3.-rozszerzenie-wymagań",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "11.4 Krok 3. Rozszerzenie wymagań",
+    "text": "11.4 Krok 3. Rozszerzenie wymagań\nDopisz do klasy TestWpisowe dwie metody. Zachowaj wcięcie czterech spacji przed słowem def.\n\n    def test_zamowienia(self):\n        for osoby, materialy, cena in [(2, False, 60), (1, True, 40),\n                                        (3, True, 120)]:\n            with self.subTest(osoby=osoby, materialy=materialy):\n                self.assertEqual(wpisowe(osoby, materialy), cena)\n\n    def test_spoza_dziedziny(self):\n        for osoby in [0, -1, 1.5]:\n            with self.subTest(osoby=osoby):\n                with self.assertRaises(ValueError):\n                    wpisowe(osoby, False)\nKażdy subTest pozwala wskazać konkretny zestaw danych. Stała wartość 30 nie spełnia nowych oczekiwań. Zwróć uwagę, że liczba metod testowych jest mniejsza od liczby sprawdzonych zestawów.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#krok-4.-implementacja-reguł",
+    "href": "tdd.html#krok-4.-implementacja-reguł",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "11.5 Krok 4. Implementacja reguł",
+    "text": "11.5 Krok 4. Implementacja reguł\nZastąp całą zawartość wpisowe.py. Uruchom testy.\ndef wpisowe(osoby, materialy):\n    if type(osoby) is not int or osoby &lt; 1:\n        raise ValueError(\"Niepoprawna liczba osób\")\n    if materialy:\n        return osoby * 30 + osoby * 10\n    return osoby * 30\nWskaż, w ilu miejscach trzeba zmienić kod, gdy cena podstawowa wzrośnie o 5 zł.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#krok-5.-refaktoryzacja",
+    "href": "tdd.html#krok-5.-refaktoryzacja",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "11.6 Krok 5. Refaktoryzacja",
+    "text": "11.6 Krok 5. Refaktoryzacja\nWyodrębnij cenę jednostkową. Zachowaj publiczną funkcję wpisowe i dotychczasowe oczekiwania.\ndef wpisowe(osoby, materialy):\n    if type(osoby) is not int or osoby &lt; 1:\n        raise ValueError(\"Niepoprawna liczba osób\")\n    cena_jednostkowa = 30 + (10 if materialy else 0)\n    return osoby * cena_jednostkowa\nUruchom niezmienione testy. Poprawny wynik dotyczy objętych nimi przypadków. Dodaj próbę dla czterech osób z materiałami. Sprawdź, czy wykryje naliczenie tylko jednej dopłaty dla całej grupy.\nNastępna iteracja. Organizator chce przyznać grupom od sześciu osób rabat 5 zł od osoby. Dopłata za materiały pozostaje bez zmian. Najpierw zapisz testy nowej reguły i ochrony dotychczasowych cen.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "tdd.html#sprawdź-rozumowanie",
+    "href": "tdd.html#sprawdź-rozumowanie",
+    "title": "11  Wytwarzanie sterowane testami w Pythonie",
+    "section": "11.7 Sprawdź rozumowanie",
+    "text": "11.7 Sprawdź rozumowanie",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Wytwarzanie sterowane testami w Pythonie</span>"
+    ]
+  },
+  {
+    "objectID": "biblioteki.html",
+    "href": "biblioteki.html",
+    "title": "12  Dobór bibliotek i testy aplikacji na Androida",
+    "section": "",
+    "text": "12.1 Gdzie powinien działać test?\nWyobraź sobie, że organizator warsztatów zamawia aplikację mobilną. Cennik pozostaje taki sam, zmieniają się sposób wprowadzania danych i cykl życia ekranu. Nie ma potrzeby uruchamiania emulatora dla każdej kombinacji liczby osób i wyboru materiałów, jeżeli obliczenia są wydzielone w niezależnej funkcji.\nFragmenty ilustrują konwencje poszczególnych bibliotek. W każdym przykładzie zakładamy dostęp do funkcji, właściwych importów oraz kontekstu testowego. Wartość oczekiwaną ustalamy z regulaminu. Obliczanie jej tą samą funkcją, którą badamy, pozbawia porównanie niezależności.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Dobór bibliotek i testy aplikacji na Androida</span>"
+    ]
+  },
+  {
+    "objectID": "biblioteki.html#teoria",
+    "href": "biblioteki.html#teoria",
+    "title": "12  Dobór bibliotek i testy aplikacji na Androida",
+    "section": "",
+    "text": "Środowisko\nPrzykładowe narzędzia\nPrzykładowa asercja\n\n\n\n\nPython\nunittest, pytest\nself.assertEqual(wpisowe(2, True), 80)\n\n\nJava\nJUnit Jupiter, Mockito do zastępowania zależności\nassertEquals(80, wpisowe(2, true));\n\n\nPHP\nPHPUnit\n$this-&gt;assertSame(80, wpisowe(2, true));\n\n\nJavaScript lub TypeScript\nJest, Vitest\nexpect(wpisowe(2, true)).toBe(80);\n\n\nC#\nxUnit.net, NUnit\nAssert.Equal(80, Wpisowe(2, true)); w xUnit.net",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Dobór bibliotek i testy aplikacji na Androida</span>"
+    ]
+  },
+  {
+    "objectID": "biblioteki.html#android",
+    "href": "biblioteki.html#android",
+    "title": "12  Dobór bibliotek i testy aplikacji na Androida",
+    "section": "12.2 Android",
+    "text": "12.2 Android\nLokalne testy JVM w src/test nadają się do sprawdzania logiki niezależnej od systemu Android. Testy instrumentalne (instrumented tests) w src/androidTest wykonuje się na urządzeniu lub emulatorze. Espresso służy do interakcji z klasycznymi widokami. W Jetpack Compose można odwołać się do właściwości semantycznych elementów. UI Automator przydaje się przy współpracy z interfejsem systemowym.\nZałóżmy, że w klasycznym interfejsie po podaniu liczby osób i wyborze materiałów istnieje widok R.id.feeDisplay. Oto końcowa asercja Espresso w Kotlinie.\nonView(withId(R.id.feeDisplay)).check(matches(withText(\"80 zł\")))\nOdpowiednik dla Compose wymaga reguły testowej composeRule i elementu oznaczonego przez Modifier.testTag(\"fee\").\ncomposeRule.onNodeWithTag(\"fee\").assertTextEquals(\"80 zł\")",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Dobór bibliotek i testy aplikacji na Androida</span>"
+    ]
+  },
+  {
+    "objectID": "biblioteki.html#ćwiczenie-projektowe",
+    "href": "biblioteki.html#ćwiczenie-projektowe",
+    "title": "12  Dobór bibliotek i testy aplikacji na Androida",
+    "section": "12.3 Ćwiczenie projektowe",
+    "text": "12.3 Ćwiczenie projektowe\nPrzyjmij wymaganie zachowania danych podczas obrotu urządzenia. Zamów materiały dla trzech osób i obróć urządzenie. Zaplanuj oddzielne asercje dla obu pól i wpisowego. Czy napis „120 zł” pozwala jednoznacznie odtworzyć zamówienie?",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Dobór bibliotek i testy aplikacji na Androida</span>"
+    ]
+  },
+  {
+    "objectID": "biblioteki.html#sprawdź-rozumowanie",
+    "href": "biblioteki.html#sprawdź-rozumowanie",
+    "title": "12  Dobór bibliotek i testy aplikacji na Androida",
+    "section": "12.4 Sprawdź rozumowanie",
+    "text": "12.4 Sprawdź rozumowanie",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Dobór bibliotek i testy aplikacji na Androida</span>"
+    ]
+  },
+  {
+    "objectID": "potok.html",
+    "href": "potok.html",
+    "title": "13  Ciągłe testowanie w potoku CI/CD",
+    "section": "",
+    "text": "13.1 Kiedy zatrzymać wydanie?\nCiągła integracja (continuous integration, CI) polega na częstym łączeniu zmian i automatycznej weryfikacji wspólnej wersji. Ciągłe dostarczanie (continuous delivery) utrzymuje gotowość do wydania, przy czym decyzja o wdrożeniu może pozostać ręczna. W ciągłym wdrażaniu (continuous deployment) zmiana spełniająca ustalone warunki trafia automatycznie do środowiska produkcyjnego.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Ciągłe testowanie w potoku CI/CD</span>"
+    ]
+  },
+  {
+    "objectID": "potok.html#teoria",
+    "href": "potok.html#teoria",
+    "title": "13  Ciągłe testowanie w potoku CI/CD",
+    "section": "",
+    "text": "Przykładowy potok z ręczną decyzją o wydaniu. Niepowodzenie wymaga analizy wyniku.\n\n\n\n\n\n\n\n\n\n\nMoment\nPrzykładowe badanie\nDecyzja po niepowodzeniu\n\n\n\n\nPrzed przekazaniem zmiany\nPrzegląd, analiza statyczna i testy funkcji\nPoprawa lub wyjaśnienie odstępstwa\n\n\nPo integracji\nWspółpraca modułów i testy podstawowych funkcji\nUstalenie wersji i warunków wystąpienia\n\n\nŚrodowisko testowe\nE2E, dostępność, wydajność i regresja zależna od ryzyka\nOcena skutków dla użytkowników\n\n\nPo wdrożeniu\nKontrola podstawowych funkcji i obserwacja wskaźników\nReakcja według uzgodnionego planu wycofania",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Ciągłe testowanie w potoku CI/CD</span>"
+    ]
+  },
+  {
+    "objectID": "potok.html#ćwiczenie-z-github-actions",
+    "href": "potok.html#ćwiczenie-z-github-actions",
+    "title": "13  Ciągłe testowanie w potoku CI/CD",
+    "section": "13.2 Ćwiczenie z GitHub Actions",
+    "text": "13.2 Ćwiczenie z GitHub Actions\nRozpakuj pakiet ćwiczeniowy. W osobnym repozytorium ćwiczeniowym umieść katalog przyklady na poziomie głównym. Zapisz wzór konfiguracji jako .github/workflows/sqai.yml. Przykład automatyzuje jeden etap CI. Nie wdraża programu.\nname: SQAI\non: [push, pull_request]\npermissions:\n  contents: read\njobs:\n  testy:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: '3.12'\n      - name: Testy cennika\n        working-directory: przyklady/tdd/5\n        run: python -m unittest -v\nPrzed wysłaniem zmian przejdź do przyklady/tdd/5 i uruchom python -m unittest -v. Sprawdź liczbę wykonanych metod. Wynik „0 testów” nie jest dowodem poprawności. W kopii roboczej zmień na chwilę cenę materiałów i ustal, który test wykrywa zmianę. Przywróć wersję wyjściową.",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Ciągłe testowanie w potoku CI/CD</span>"
+    ]
+  },
+  {
+    "objectID": "potok.html#ćwiczenie",
+    "href": "potok.html#ćwiczenie",
+    "title": "13  Ciągłe testowanie w potoku CI/CD",
+    "section": "13.3 Ćwiczenie",
+    "text": "13.3 Ćwiczenie\nZaproponuj kolejny etap potoku dla kalkulatora druku. Jakie warunki muszą być spełnione, aby skrypt przeglądarkowy mógł wykonać próbę? Które informacje zachowasz po niepowodzeniu?",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Ciągłe testowanie w potoku CI/CD</span>"
+    ]
+  },
+  {
+    "objectID": "potok.html#sprawdź-rozumowanie",
+    "href": "potok.html#sprawdź-rozumowanie",
+    "title": "13  Ciągłe testowanie w potoku CI/CD",
+    "section": "13.4 Sprawdź rozumowanie",
+    "text": "13.4 Sprawdź rozumowanie",
+    "crumbs": [
+      "III · Od interfejsu do wdrożenia",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Ciągłe testowanie w potoku CI/CD</span>"
+    ]
+  },
+  {
+    "objectID": "bieg-jury.html",
+    "href": "bieg-jury.html",
+    "title": "14  Bieg Jury · samodzielne badanie",
+    "section": "",
+    "text": "14.1 Zrozum problem\nOrganizator Biegu Jury chce rozpocząć zapisy. Masz ocenić, czy dostępna wersja aplikacji jest do tego przygotowana. Na jakiej podstawie sformułujesz rekomendację?\nPobierz pakiet laboratoryjny, rozpakuj go i przejdź do katalogu laboratorium z oryginalnym plikiem find-a-bug.html. Z poziomu tego katalogu wykonaj python -m http.server 8001 --bind 127.0.0.1. W systemie Windows możesz użyć py zamiast python. Otwórz aplikację laboratoryjną w oddzielnym profilu przeglądarki. Po zakończeniu zatrzymaj serwer klawiszami Ctrl+C.\nUżywaj wyłącznie fikcyjnych danych i sztucznych plików. Nie podawaj danych osobowych ani rzeczywistych dokumentów. Aplikacja działa lokalnie i symuluje wysyłanie wiadomości.\nPrzeczytaj regulamin. Zanim rozpoczniesz próby, określ, co można rozstrzygnąć na podstawie dostępnych informacji. Zapisz osobno pytania do organizatora.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bieg Jury · samodzielne badanie</span>"
+    ]
+  },
+  {
+    "objectID": "bieg-jury.html#opracuj-plan",
+    "href": "bieg-jury.html#opracuj-plan",
+    "title": "14  Bieg Jury · samodzielne badanie",
+    "section": "14.2 Opracuj plan",
+    "text": "14.2 Opracuj plan\nCzy rozwiązywano już podobny problem? Wybierz wcześniejsze zadanie. Opisz podobieństwo, które uzasadnia przeniesienie metody, i jedną różnicę, przez którą trzeba ją dostosować. Jeżeli proponujesz własną metodę, uzasadnij jej wybór.\nZaprojektuj przypadki testowe. Dla każdego ustal, co chcesz rozstrzygnąć, jak przeprowadzisz próbę oraz na jakiej podstawie przewidujesz wynik. Zapisz pierwszą wersję planu przed wykonaniem prób.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bieg Jury · samodzielne badanie</span>"
+    ]
+  },
+  {
+    "objectID": "bieg-jury.html#wykonaj-plan",
+    "href": "bieg-jury.html#wykonaj-plan",
+    "title": "14  Bieg Jury · samodzielne badanie",
+    "section": "14.3 Wykonaj plan",
+    "text": "14.3 Wykonaj plan\nPrzeprowadź zaprojektowane testy. Zachowaj pierwotne oczekiwania. Jeśli obserwacja podsunie Ci nowy pomysł, dopisz go jako kolejny przypadek. Odróżnij obserwacje od przypuszczeń dotyczących ich przyczyn.\n\nKarta pracy\nNotatki pozostają w tej przeglądarce. Pobierz kopię planu przed rozpoczęciem prób i drugą po zakończeniu pracy.\n\nPobierz kartę pracy (.txt)",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bieg Jury · samodzielne badanie</span>"
+    ]
+  },
+  {
+    "objectID": "bieg-jury.html#spójrz-wstecz",
+    "href": "bieg-jury.html#spójrz-wstecz",
+    "title": "14  Bieg Jury · samodzielne badanie",
+    "section": "14.4 Spójrz wstecz",
+    "text": "14.4 Spójrz wstecz\nKtóra próba dostarczyła najwięcej informacji? Jak zmienił się Twój sposób rozumienia problemu? Czy osoba dysponująca Twoim opisem mogłaby odtworzyć wynik i podważyć Twój wniosek?\nPrzekaż organizatorowi rekomendację wraz z uzasadnieniem. Wskaż, czego nadal nie wiadomo. Jeżeli wszystkie próby potwierdziły oczekiwania, określ zakres, w którym możesz bronić tego wniosku.\nKryteria oceny obejmują jakość uzasadnienia, samodzielność projektu, odtwarzalność prób i zgodność wniosków z dowodami. Liczba zgłoszonych defektów nie wyznacza wyniku pracy.",
+    "crumbs": [
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bieg Jury · samodzielne badanie</span>"
+    ]
+  },
+  {
+    "objectID": "zrodla.html",
+    "href": "zrodla.html",
+    "title": "Źródła i materiały do pracy własnej",
+    "section": "",
+    "text": "Podstawy i techniki",
+    "crumbs": [
+      "Źródła i materiały do pracy własnej"
+    ]
+  },
+  {
+    "objectID": "zrodla.html#podstawy-i-techniki",
+    "href": "zrodla.html#podstawy-i-techniki",
+    "title": "Źródła i materiały do pracy własnej",
+    "section": "",
+    "text": "ISTQB, Certified Tester Foundation Level. Sylabus i materiały dotyczące zasad testowania, poziomów i technik projektowania testów.\nAndreas Spillner, The W Model – Strengthening the Bond Between Development and Test. Rozwinięcie modelu V.\nBarry W. Boehm, A Spiral Model of Software Development and Enhancement, 1988.\nNIST, Combinatorial Methods for Trust and Assurance. Zakres i ograniczenia pokrycia kombinacji.\nGeorge Pólya, How to Solve It. Inspiracja dla pytań heurystycznych i refleksji po rozwiązaniu zadania.",
+    "crumbs": [
+      "Źródła i materiały do pracy własnej"
+    ]
+  },
+  {
+    "objectID": "zrodla.html#dokumentacja-narzędzi",
+    "href": "zrodla.html#dokumentacja-narzędzi",
+    "title": "Źródła i materiały do pracy własnej",
+    "section": "Dokumentacja narzędzi",
+    "text": "Dokumentacja narzędzi\n\nKatalon Studio — Spy Web i verifyElementText.\nSelenium — oczekiwanie na spełnienie warunku.\nPython — unittest.\nAndroid Developers — Espresso i testy Compose.\nGitHub Actions — budowanie i testowanie projektów w Pythonie.",
+    "crumbs": [
+      "Źródła i materiały do pracy własnej"
+    ]
+  },
+  {
+    "objectID": "zrodla.html#materiały-laboratoryjne",
+    "href": "zrodla.html#materiały-laboratoryjne",
+    "title": "Źródła i materiały do pracy własnej",
+    "section": "Materiały laboratoryjne",
+    "text": "Materiały laboratoryjne\nFormularz „Bieg Jury” wygenerowany w Google Gemini według założeń autorki stanowi przedmiot badania. Jego regulamin stanowi podstawę oczekiwań. Projekty kodu Python i scenariusze testowe przygotowano na potrzeby SQAI.\nPobierz pięć etapów TDD, skrypty przeglądarkowe, konfigurację CI i formularz. Rozpakuj archiwum. Uruchom serwer wyłącznie w katalogu laboratorium. Każdy etap TDD ma własny katalog i te same nazwy modułów, dlatego uruchamiaj go oddzielnie.",
+    "crumbs": [
+      "Źródła i materiały do pracy własnej"
+    ]
+  },
+  {
+    "objectID": "zrodla.html#licencje",
+    "href": "zrodla.html#licencje",
+    "title": "Źródła i materiały do pracy własnej",
+    "section": "Autorstwo i licencje",
+    "text": "Autorstwo i licencje\n© 2026 Magdalena A. Tkacz. SQAI — Wprowadzenie do zapewniania jakości oprogramowania, wydanie 0.1 PL. Repozytorium wydania.\nTekst, pytania, wskazówki i ilustracje autorskie są objęte licencją CC BY-NC-ND 4.0. Oznaczenie autorstwa i zakres licencji.\nWarunki korzystania z kodu pozwalają na samodzielną naukę oraz bezpłatne zajęcia niekomercyjne. Użycie kodu w odpłatnych kursach, również objętych abonamentem lub czesnym, wymaga odrębnej zgody w zakresie praw przysługujących autorce. Biblioteki, motywy i pozostałe komponenty zewnętrzne zachowują własne licencje. Wykaz komponentów i teksty licencji.\nPrzy opracowaniu materiałów oraz generowaniu i testowaniu kodu wykorzystano narzędzia sztucznej inteligencji OpenAI.",
+    "crumbs": [
+      "Źródła i materiały do pracy własnej"
+    ]
+  }
+]

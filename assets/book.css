@@ -1,0 +1,28 @@
+main{max-width:840px;line-height:1.65}
+h1,h2,h3{color:#19394c;letter-spacing:-.02em}
+#lab,#lesson{background:#f4f8f7;border:1px solid #c8dcd8;border-top:4px solid #00745e;border-radius:12px;padding:clamp(14px,3vw,30px);margin:1.6rem 0;scroll-margin-top:90px}
+#lab svg,#lesson progress,#lab input{width:100%;accent-color:#00745e}
+#lab output,#lesson small{font-weight:600;color:#006756}
+#lesson h3{margin:1rem 0}
+#lesson button,#lesson input:not([type=radio]),#lesson label{background:white;border:1px solid #8eaaa5;padding:.5rem .85rem;border-radius:7px;margin:.4rem .3rem .4rem 0;color:#174b48;max-width:100%}
+#lesson label{display:block;cursor:pointer}
+#lesson label:has(:checked){background:#d4ede6}
+#lesson button:enabled:hover,#lesson button[type=submit]{background:#006b58;color:white}
+#lesson button:disabled{opacity:.55}
+@media print{
+ body.report *:not(:has(#lesson)):not(#lesson):not(#lesson *){display:none!important}
+ #lesson{font-size:11pt}
+ #lesson button{display:none!important}
+}
+
+main figure img{width:100%;height:auto}
+main table{font-size:.94rem}
+main h2{border-bottom:2px solid #d5e8e4;padding-bottom:.45rem}
+main form:not(#lesson form),#pairs{background:#eef6f5;padding:1rem;border-radius:.6rem}
+main form output,#pairs p{display:block;color:#154f47;margin-top:1rem}
+#pairs label,main form label{padding:.35rem}
+@media(max-width:600px){main table{font-size:.85rem}main figure{overflow:auto}main figure img{min-width:560px}}
+#notes{background:#edf6f5;padding:1.2rem;border-radius:12px}
+#notes label{display:block;color:#16483f;font-weight:600}
+#notes textarea{width:100%;margin:.3rem 0 1rem;border:1px solid #759b99;border-radius:6px;padding:.6rem}
+#notes button{background:#006b58;color:white;border:0;border-radius:6px;padding:.6rem}
