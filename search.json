@@ -40,11 +40,21 @@
     ]
   },
   {
-    "objectID": "index.html#jak-korzystać-z-pomocy",
-    "href": "index.html#jak-korzystać-z-pomocy",
+    "objectID": "index.html#punktacja",
+    "href": "index.html#punktacja",
     "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
-    "section": "Jak korzystać z pomocy?",
-    "text": "Jak korzystać z pomocy?\nNajpierw podejmij próbę. Błąd nie kosztuje punktów. Wcześniejsza podpowiedź obniża pulę o 15 punktów. Po dwóch kolejnych błędach otrzymasz stopniowo dokładniejsze wskazówki. Po trzecim możesz wrócić do teorii, odłożyć zadanie, zrezygnować lub poznać rozwiązanie. Wynik końcowy sprawdzisz na nowych przykładach. Postępy są zapisywane lokalnie w tej przeglądarce.\nInspiracja metodyczna — George Pólya, How to Solve It, części I–III. Spis treści.\nKażda lekcja zawiera krótką samoocenę, dwa zadania z pomocą i dwa nowe pytania bez wskazówek. Wynik tych dwóch pytań daje jedynie orientacyjną informację o opanowaniu materiału. Raport można wydrukować. Wybór rozdziału w spisie treści jest swobodny.\nPobierz komplet plików do laboratoriów\nRozpocznij pierwszą lekcję",
+    "section": "Jak naliczane są punkty?",
+    "text": "Jak naliczane są punkty?\nZa pierwsze trzy zadania w każdej lekcji możesz zdobyć po 10 punktów, łącznie 30. Najpierw spróbuj samodzielnie. Pomyłka nie obniża wyniku.\n\n\n\n\n\n\n\nPrzebieg pracy\nPunkty za zadanie\n\n\n\n\nRozwiązujesz zadanie samodzielnie, także po kilku próbach\n10\n\n\nRozwiązujesz zadanie po wskazówkach wyświetlonych po błędzie\n10\n\n\nProsisz o podpowiedź przed pierwszą próbą, a później rozwiązujesz zadanie\n8\n\n\nOdsłaniasz rozwiązanie lub rezygnujesz\n0\n\n\n\nPo pierwszym i drugim błędzie zobaczysz wskazówkę. Po trzecim możesz wrócić do materiału i ponowić próby, odłożyć zadanie, zakończyć je bez rozwiązania albo wyświetlić wyjaśnienie. Odłożone zadanie znajdziesz w raporcie. Do czasu rozwiązania nie zwiększa sumy punktów. Po powrocie zachowujesz możliwość zdobycia 10 lub 8 punktów zgodnie z wcześniejszym wyborem.\n\nPrzykład. W pierwszym zadaniu poprawiasz odpowiedź po błędzie (10 pkt). W drugim prosisz o podpowiedź przed pierwszą próbą i rozwiązujesz zadanie (8 pkt). Trzecie odkładasz. W raporcie widzisz 18/30 pkt. Po samodzielnym rozwiązaniu trzeciego zadania wynik wzrasta do 28/30 pkt.",
+    "crumbs": [
+      "Jak korzystać z podręcznika?"
+    ]
+  },
+  {
+    "objectID": "index.html#co-oznaczają-procenty-w-raporcie",
+    "href": "index.html#co-oznaczają-procenty-w-raporcie",
+    "title": "SQAI · Wprowadzenie do zapewniania jakości oprogramowania",
+    "section": "Co oznaczają procenty w raporcie?",
+    "text": "Co oznaczają procenty w raporcie?\nPostęp pokazuje, ile z pięciu pytań ma już zapisany wynik lub decyzję. Obejmuje również odłożenie i rezygnację. Opanowanie materiału to odsetek poprawnych odpowiedzi na dwa nowe pytania końcowe bez podpowiedzi. Jedna poprawna odpowiedź oznacza 50%, dwie oznaczają 100%. Pytania końcowe nie zmieniają sumy punktów za ćwiczenia.\nWyniki służą samoocenie. Postępy są zapisywane lokalnie w tej przeglądarce.\nRaport możesz wydrukować lub zapisać jako PDF. Wybór rozdziału w spisie treści jest swobodny.\nPobierz komplet plików do laboratoriów\nRozpocznij pierwszą lekcję",
     "crumbs": [
       "Jak korzystać z podręcznika?"
     ]

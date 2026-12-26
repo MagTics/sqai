@@ -1,0 +1,61 @@
+/* MatDydLab — extensions for Spacelab / Zenburn */
+.note, .definition, .warning, .example, .task, .result, .submission {
+  background-color: var(--mdl-bg);
+  border-left: 4px solid var(--mdl-accent);
+  color: #333;
+  padding: 12px 18px;
+  margin: 16px 0;
+  border-radius: 0 4px 4px 0;
+  overflow-wrap: break-word;
+}
+.note { --mdl-bg: #f2f2f2; --mdl-accent: #909090; }
+.definition { --mdl-bg: #edf4fa; --mdl-accent: #428bca; }
+.warning { --mdl-bg: #faf5e8; --mdl-accent: #d6a037; }
+.example { --mdl-bg: #edf5ee; --mdl-accent: #5b9367; }
+.task { --mdl-bg: #f2eff7; --mdl-accent: #8174a5; }
+.result { --mdl-bg: #eaf5f5; --mdl-accent: #368b8b; }
+.submission { --mdl-bg: #edf1f6; --mdl-accent: #546780; }
+.note > :last-child, .definition > :last-child, .warning > :last-child,
+.example > :last-child, .task > :last-child, .result > :last-child,
+.submission > :last-child { margin-bottom: 0; }
+@media print {
+  .note, .definition, .warning, .example, .task, .result, .submission {
+    background-color: #fff !important;
+    color: #000;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+/* Inline code: bold maroon, excluding code blocks */
+html body code:not(pre code) { color: maroon !important; background: transparent !important; font-weight: 700 !important; font-family: Consolas, monospace !important; font-size: 1em; padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; } @media print { html body code:not(pre code) { color: #000 !important; } }
+
+.graph-figure{margin:20px 0;scroll-margin-top:16px;break-inside:avoid}.graph-figure > p:last-child{text-align:center;color:#444;font-size:0.95em}.graph-figure:target{outline:2px solid #428bca;outline-offset:6px}
+pre.mermaid{background:white;border:0;text-align:center}
+
+/* Tables and figures: independent of Bootstrap's table classes. */
+.main-container table { border-collapse: collapse; width: 100%; margin: .7em 0 1em; }
+.main-container th, .main-container td { padding: 7px 9px; border-bottom: 1px solid #c9d2d9; vertical-align: top; }
+.main-container th { font-weight: 700; border-bottom: 2px solid #9faeb9; }
+.main-container table code { white-space: normal; overflow-wrap: anywhere; }
+.graph-figure .mdl-diagram { display: block; text-align: center; margin: .75em auto; overflow-x: auto; }
+.graph-figure .mdl-diagram img, .graph-figure .mdl-diagram svg { display: block; max-width: 100%; height: auto; margin: auto; }
+/* Hide source only in figures with an explicitly provided static fallback. */
+.graph-figure.mdl-static pre.mermaid { display: none; }
+@media print { .graph-figure { break-inside: avoid; } }
+
+/* MatDydLab — interactive extension, 2026-12-08 */
+.mdl-filter,.mdl-experiment{border:1px solid #aebac4;border-radius:6px;padding:14px;margin:16px 0}
+.mdl-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.mdl-chip{border:1px solid #687786;border-radius:16px;padding:5px 12px;color:#222;font:inherit;cursor:pointer}
+.mdl-chip-layer{background:#b9daf5}.mdl-chip-math{background:#f8d68b}
+.mdl-chip[aria-pressed=true]{outline:2px solid #333;outline-offset:2px;font-weight:bold}
+.mdl-chip[aria-pressed=true]::before{content:'✓ '}
+.mdl-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.mdl-controls label{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+.mdl-controls input[type=number]{width:5em}.mdl-controls select,.mdl-controls button{font:inherit;padding:5px}
+.mdl-experiment svg{display:block;width:100%;max-width:680px;height:auto;margin:12px auto}
+.mdl-output{overflow-wrap:anywhere;white-space:pre-wrap;font-family:Consolas,monospace;font-size:1em;padding:8px;background:#f4f4f4}
+.mdl-experiment :focus-visible,.mdl-filter :focus-visible{outline:3px solid #245c9e;outline-offset:3px}
+.mdl-experiment figcaption{text-align:center;color:#444;margin:8px 0}
+@media print{.mdl-controls,.mdl-filter{display:none}.mdl-chip{background:white!important;color:black}.mdl-experiment{break-inside:avoid}}

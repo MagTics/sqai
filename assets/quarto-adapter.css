@@ -1,0 +1,35 @@
+/* Quarto compatibility only. The palette and experiment styles are in the
+   unmodified upstream matdydlab.css. */
+main.content table { border-collapse: collapse; width: 100%; margin: .7em 0 1em; }
+main.content th, main.content td { padding: 7px 9px; border-bottom: 1px solid #c9d2d9; vertical-align: top; }
+main.content th { font-weight: 700; border-bottom: 2px solid #9faeb9; }
+main.content table code { white-space: normal; overflow-wrap: anywhere; }
+
+/* Additional MathAI classes use exactly the existing MatDydLab palette. */
+.explore, .self-check, .challenge, .application {
+  background-color: var(--mdl-bg);
+  border-left: 4px solid var(--mdl-accent);
+  color: #333;
+  padding: 12px 18px;
+  margin: 16px 0;
+  border-radius: 0 4px 4px 0;
+  overflow-wrap: break-word;
+}
+.explore { --mdl-bg: #edf4fa; --mdl-accent: #428bca; }
+.self-check { --mdl-bg: #edf5ee; --mdl-accent: #5b9367; }
+.challenge { --mdl-bg: #f2eff7; --mdl-accent: #8174a5; }
+.application { --mdl-bg: #eaf5f5; --mdl-accent: #368b8b; }
+.explore > :last-child, .self-check > :last-child, .challenge > :last-child,
+.application > :last-child { margin-bottom: 0; }
+.self-check summary, .challenge summary, details.mdl-code summary {
+  cursor: pointer; font-weight: 600;
+}
+details.mdl-code { margin: 1em 0; }
+details.mdl-code summary { margin-bottom: .5em; }
+.explore canvas { display: block; max-width: 100%; height: auto; margin: .75rem auto; background: #fff; border: 1px solid #aebac4; }
+.explore input[type=range] { accent-color: #428bca; width: min(100%, 22rem); vertical-align: middle; }
+.explore :focus-visible { outline: 3px solid #245c9e; outline-offset: 3px; }
+@media print {
+ .explore, .self-check, .challenge, .application { background: white !important; color: black; break-inside: avoid; }
+ .explore input, .explore button { display: none; }
+}

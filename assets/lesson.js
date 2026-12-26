@@ -7,7 +7,9 @@
   const fresh=()=>({tries:0,total:0,early:false,status:''});
   let state={i:0,rows:qs.map(fresh)}, warning='';
   try{state=JSON.parse(localStorage.getItem(key))||state}catch{}
-  const points=r=>100-15*r.early;
+  const maxPoints=10, hintCost=2;
+  const points=r=>maxPoints-(r.early?hintCost:0);
+  const earned=r=>r.status==='ok'?points(r):0;
   const label={ok:'Rozwiązano',later:'Do powtórki',skip:'Rezygnacja',shown:'Wyświetlono rozwiązanie',miss:'Błąd w sprawdzianie'};
   function draw(){
     try{localStorage.setItem(key,JSON.stringify(state))}catch{warning='Zapis niedostępny. Postęp zniknie po zamknięciu strony.'}
@@ -20,17 +22,26 @@
       const b=add('button',txt);b.type='button';b.onclick=()=>{action();draw();root.focus()};return b;
     }
     root.tabIndex=-1;
+    root.classList.add('self-check');
     const {i,rows}=state, r=rows[i],q=qs[i], n=qs.length;
     const done=rows.filter(a=>a.status).length;
     if(warning)add('p',warning);
     add('small',data.title+'  /  Postęp '+Math.round(100*done/n)+'%');
     const bar=add('progress','');bar.max=n;bar.value=done;bar.ariaLabel='Postęp';
+    const practice=rows.filter((a,j)=>qs[j].kind!=='check');
+    const sum=practice.reduce((v,row)=>v+earned(row),0);
+    const rules=add('details','');
+    add('summary','Zasady punktacji',rules);
+    add('p','Za rozwiązanie otrzymujesz 10 pkt. Błędne próby i wskazówki po błędzie nie obniżają wyniku. Jeśli poprosisz o podpowiedź przed pierwszą próbą, możesz zdobyć 8 pkt.',rules);
+    add('p','Po trzech błędach możesz ponowić próby lub odłożyć zadanie bez utraty dostępnych punktów. Rezygnacja i odsłonięcie rozwiązania dają 0 pkt. Dwa końcowe pytania sprawdzają opanowanie materiału oddzielnie.',rules);
+    add('a','Przykład i objaśnienie raportu',rules).href='index.html#punktacja';
     if(!q){
       add('h3','Raport z lekcji');
+      add('strong','Ćwiczenia · '+sum+'/'+(maxPoints*practice.length)+' pkt');
       const checks=rows.filter((a,j)=>qs[j].kind==='check');
       if(checks.length)add('p','Opanowanie materiału · '+Math.round(100*checks.filter(a=>a.status==='ok').length/checks.length)+'% (nowe zadania, pierwsza próba)');
       rows.forEach((a,j)=>{
-        add('p', (j+1)+'. '+label[a.status]+ ' · próby '+a.total+(qs[j].kind==='check'?'':' · '+(a.status==='ok'?points(a):0)+'/100 pkt'));
+        add('p', (j+1)+'. '+label[a.status]+ ' · próby '+a.total+(qs[j].kind==='check'?'':a.status==='later'?' · do zdobycia '+points(a)+' pkt':' · '+earned(a)+'/'+maxPoints+' pkt'));
         if(a.status==='later')button('Wróć do zadania '+(j+1),()=>{state.i=j;a.tries=0;a.status=''});
         if(qs[j].kind==='check')add('p',qs[j].prompt+' '+qs[j].why);
       });
@@ -41,9 +52,11 @@
     }
     const test=q.kind==='check';
     add('h3',(test?'Sprawdzian końcowy':q.kind==='quick'?'Krótka samoocena':'Zadanie')+' · '+(i+1)+'/'+n);
+    if(!test && !r.total && !r.early && !r.status)
+      add('p','Za rozwiązanie otrzymasz 10 pkt. Błędy nie kosztują punktów. Podpowiedź przed pierwszą próbą obniża wynik do 8 pkt.').className='score-guide';
     add('p',q.prompt);
     if(r.status){
-      add('p',(test?'Odpowiedź zapisana.':label[r.status])+(r.status==='ok'&&!test?' · '+points(r)+' pkt':''));
+      add('p',(test?'Odpowiedź zapisana.':label[r.status])+(!test?(r.status==='later'?' · do zdobycia '+points(r)+' pkt':' · '+earned(r)+'/10 pkt'):''));
       if(!test&&['shown','ok'].includes(r.status))add('p',q.why);
       button('Dalej',()=>{const next=rows.findIndex(a=>!a.status);state.i=next<0?n:next});
       return;
@@ -61,7 +74,7 @@
       button('Pokaż rozwiązanie · 0 pkt',()=>r.status='shown');
       return;
     }
-    add('small',test?'Jedna próba. Wyjaśnienia znajdziesz w raporcie.':'Próba '+(r.tries+1)+' z 3 · do zdobycia '+points(r)+' pkt');
+    add('small',test?'Jedna próba. To pytanie wpływa tylko na procent opanowania materiału.':'Próba '+(r.tries+1)+' z 3'+(r.total||r.early?' · do zdobycia '+points(r)+' pkt':''));
     const form=add('form','');
     if(q.choices)q.choices.forEach((v,j)=>{
       const l=add('label','',form),input=add('input','',l);
@@ -81,7 +94,7 @@
       else if(test)r.status='miss';
       draw();root.focus();
     };
-    if(!test&&!r.total&&!r.early)button('Podpowiedź przed próbą (−15 pkt)',()=>r.early=true);
+    if(!test&&!r.total&&!r.early)button('Podpowiedź przed próbą (−2 pkt)',()=>r.early=true);
     button('Dalej',()=>{}).disabled=true;
   }
   draw();
