@@ -1,6 +1,6 @@
 SQAI 0.1 PL — warunki korzystania z kodu do celów dydaktycznych
-Wersja 1.0 · 2026
-SPDX-License-Identifier: LicenseRef-SQAI-Educational-1.0
+Wersja 1.1 · 2026
+SPDX-License-Identifier: LicenseRef-SQAI-Educational-1.1
 
 1. Zakres
 
@@ -58,3 +58,12 @@ według założeń autorki. Przekazany plik zachowano bez zmian. Przy tworzeniu
 i testowaniu pozostałych przykładów oraz mechanizmu lekcji korzystano
 z narzędzi OpenAI. Informacja ta opisuje sposób przygotowania materiałów
 i nie przypisuje autorstwa narzędziom.
+
+6. Zastrzeżenie uprawnień licencjodawcy
+
+Ograniczenia wynikające z niniejszej licencji dotyczą licencjobiorców.
+Licencjodawca zachowuje prawo do korzystania z kodu w pełnym zakresie
+przysługujących mu praw, w tym do prowadzenia odpłatnej działalności
+dydaktycznej, szkoleniowej i wydawniczej oraz udzielania odrębnych
+licencji na innych warunkach. Dotyczy to również zajęć na studiach
+niestacjonarnych. Postanowienie to nie narusza praw osób trzecich.

@@ -1,0 +1,39 @@
+name: Niejasność
+description: Wskaż fragment, który wymaga dokładniejszego wyjaśnienia.
+title: '[Niejasność] '
+labels:
+- question
+body:
+- type: markdown
+  attributes:
+    value: '**To zgłoszenie będzie publiczne.** Nie podawaj danych osobowych, ocen, rozwiązań ani defektów znalezionych w
+      „Biegu Jury”. Prace i pytania indywidualne przekaż prowadzącej prywatnie.'
+- type: input
+  id: miejsce
+  attributes:
+    label: Rozdział lub miejsce w książce
+    description: Podaj tytuł, numer sekcji albo odsyłacz. Dla całej książki wpisz „całość”.
+  validations:
+    required: true
+- type: textarea
+  id: pytanie
+  attributes:
+    label: W którym miejscu pojawia się trudność?
+    description: Wskaż pojęcie, przejście między krokami albo sformułowanie w poleceniu.
+  validations:
+    required: true
+- type: textarea
+  id: pomoc
+  attributes:
+    label: Co pomogłoby Ci zrozumieć ten fragment?
+    description: Może przydałby się rysunek, przykład albo krótka definicja?
+  validations:
+    required: false
+- type: input
+  id: wersja
+  attributes:
+    label: Wersja podręcznika
+    description: Numer znajdziesz w stopce. Popraw go, jeśli korzystasz z innego wydania.
+    value: 0.1 PL
+  validations:
+    required: true
