@@ -1,0 +1,25 @@
+SQAI — Wprowadzenie do zapewniania jakości oprogramowania
+Software Quality Assurance Introduction · Wydanie 0.1 PL
+
+© 2026 Magdalena A. Tkacz
+
+Autorskie treści dydaktyczne, w tym tekst, pytania, wskazówki, ilustracje
+i schematy, są udostępniane na licencji Creative Commons Uznanie autorstwa
+– Użycie niekomercyjne – Bez utworów zależnych 4.0 Międzynarodowa
+(CC BY-NC-ND 4.0), o ile przy danym materiale nie wskazano inaczej.
+
+SPDX-License-Identifier: CC-BY-NC-ND-4.0
+Informacja o licencji: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pl
+Pełny tekst prawny: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.pl
+
+Proponowane oznaczenie przy udostępnianiu:
+Magdalena A. Tkacz, SQAI — Wprowadzenie do zapewniania jakości
+oprogramowania, wydanie 0.1 PL, https://github.com/MagTics/sqai,
+CC BY-NC-ND 4.0, https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Licencja ta nie obejmuje kodu programów ani komponentów osób trzecich.
+Warunki dotyczące kodu opisano oddzielnie. Prawa do materiałów zewnętrznych
+pozostają przy ich uprawnionych. Zobacz THIRD_PARTY_NOTICES.md.
+
+Przy przygotowaniu materiałów oraz generowaniu i testowaniu kodu
+wykorzystano narzędzia sztucznej inteligencji OpenAI.
