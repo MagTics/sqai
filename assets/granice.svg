@@ -2,5 +2,5 @@
 <rect width="760" height="145" rx="14" fill="#eff5f5"/>
 <g font-family="sans-serif" font-size="19" text-anchor="middle" fill="#173951">
 <text x="125" y="46">1 kartka</text><text x="380" y="46">2–40 kartek</text><text x="635" y="46">41–100 kartek</text>
-<path stroke="#007560" stroke-width="4" d="M25 67H735 M250 52V82 M510 52V82"/>
+<path stroke="#66839b" stroke-width="4" d="M25 67H735 M250 52V82 M510 52V82"/>
 <text x="125" y="110">Pominięcie</text><text x="380" y="110">Zszycie</text><text x="635" y="110">Propozycja podziału</text></g></svg>

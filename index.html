@@ -38,10 +38,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-838292ca108d4a77d1528a2dedbc84ef.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b8c299e30e2f001731dc4f1f9f1060a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e385f7687bdef236928ff9a4d4c569bd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "Brak wyników",
@@ -59,6 +59,8 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+<link rel="stylesheet" href="assets/matdydlab.css">
+<link rel="stylesheet" href="assets/quarto-adapter.css">
 <link rel="stylesheet" href="assets/book.css">
 </head>
 
@@ -248,19 +250,10 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="jak-korzystać-z-podręcznika" class="level1 unnumbered">
 <h1 class="unnumbered">Jak korzystać z podręcznika?</h1>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Adnotacja</span>Wydanie 0.1 PL · w opracowaniu
-</div>
-</div>
-<div class="callout-body-container callout-body">
+<div class="note">
+<p><strong>Wydanie 0.1 PL · w opracowaniu</strong></p>
 <p>Jeśli zauważysz błąd lub niejasność, <a href="https://github.com/MagTics/sqai/issues/new/choose">zgłoś uwagę</a>. Masz pomysł na lepsze wyjaśnienie, nowy przykład lub eksperyment? <a href="https://github.com/MagTics/sqai/issues/new?template=03-ideas.yml">Prześlij go przez IDEAS</a>.</p>
 <p>Zgłoszenia są publiczne. Rozwiązania zadań, wyniki badania „Biegu Jury” i sprawy dotyczące ocen przekaż prowadzącej prywatnie.</p>
-</div>
 </div>
 <p><strong>Czy można zaakceptować wersję programu, w której wszystkie testy zakończyły się powodzeniem?</strong> Odpowiedź zależy między innymi od tego, czego w ogóle nie sprawdzono. W kolejnych lekcjach zbudujesz argumentację, którą przedstawisz osobie odpowiedzialnej za wydanie programu.</p>
 <table class="caption-top table">
@@ -294,7 +287,7 @@ ul.task-list li input[type="checkbox"] {
 <p>W lekcjach poznasz sposób rozwiązania przykładowego problemu. Na końcu książki otrzymasz inne zadanie. Zapisuj, dlaczego dana metoda pasowała do przykładu oraz przy jakich założeniach przestałaby być użyteczna. Te notatki przydadzą się podczas wyboru własnej strategii.</p>
 <p>Wyobraź sobie, że dwa programy przetwarzają te same dane. Pierwszy kończy pracę po 10 sekundach, drugi po 4. <strong>Który wybierzesz?</strong> Zanim rozwiniesz odpowiedź, zapisz jedno pytanie do autorów obu programów.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -303,7 +296,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Czy oba programy dają poprawny wynik? Czy pomiar obejmuje wczytanie danych? Czy porównano je na tym samym komputerze? Każde z tych pytań może zmienić decyzję.</p>
 </div>
@@ -331,11 +324,49 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>Spróbuj teraz sformułować własną informację zwrotną dla osoby, która porównała szybkość programów, ale pominęła sprawdzenie wyników.</p>
 </section>
-<section id="jak-korzystać-z-pomocy" class="level2">
-<h2 class="anchored" data-anchor-id="jak-korzystać-z-pomocy">Jak korzystać z pomocy?</h2>
-<p>Najpierw podejmij próbę. Błąd nie kosztuje punktów. Wcześniejsza podpowiedź obniża pulę o 15 punktów. Po dwóch kolejnych błędach otrzymasz stopniowo dokładniejsze wskazówki. Po trzecim możesz wrócić do teorii, odłożyć zadanie, zrezygnować lub poznać rozwiązanie. Wynik końcowy sprawdzisz na nowych przykładach. Postępy są zapisywane lokalnie w tej przeglądarce.</p>
-<p>Inspiracja metodyczna — George Pólya, <em>How to Solve It</em>, części I–III. <a href="https://www.cut-the-knot.org/books/how_to/content.shtml">Spis treści</a>.</p>
-<p>Każda lekcja zawiera krótką samoocenę, dwa zadania z pomocą i dwa nowe pytania bez wskazówek. Wynik tych dwóch pytań daje jedynie orientacyjną informację o opanowaniu materiału. Raport można wydrukować. Wybór rozdziału w spisie treści jest swobodny.</p>
+<section id="punktacja" class="level2">
+<h2 class="anchored" data-anchor-id="punktacja">Jak naliczane są punkty?</h2>
+<p>Za pierwsze trzy zadania w każdej lekcji możesz zdobyć <strong>po 10 punktów, łącznie 30</strong>. Najpierw spróbuj samodzielnie. Pomyłka nie obniża wyniku.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Przebieg pracy</th>
+<th style="text-align: right;">Punkty za zadanie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rozwiązujesz zadanie samodzielnie, także po kilku próbach</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>Rozwiązujesz zadanie po wskazówkach wyświetlonych po błędzie</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>Prosisz o podpowiedź przed pierwszą próbą, a później rozwiązujesz zadanie</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td>Odsłaniasz rozwiązanie lub rezygnujesz</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Po pierwszym i drugim błędzie zobaczysz wskazówkę. Po trzecim możesz wrócić do materiału i ponowić próby, odłożyć zadanie, zakończyć je bez rozwiązania albo wyświetlić wyjaśnienie. Odłożone zadanie znajdziesz w raporcie. Do czasu rozwiązania nie zwiększa sumy punktów. Po powrocie zachowujesz możliwość zdobycia 10 lub 8 punktów zgodnie z wcześniejszym wyborem.</p>
+<div class="example">
+<p><strong>Przykład.</strong> W pierwszym zadaniu poprawiasz odpowiedź po błędzie (10 pkt). W drugim prosisz o podpowiedź przed pierwszą próbą i rozwiązujesz zadanie (8 pkt). Trzecie odkładasz. W raporcie widzisz 18/30 pkt. Po samodzielnym rozwiązaniu trzeciego zadania wynik wzrasta do 28/30 pkt.</p>
+</div>
+</section>
+<section id="co-oznaczają-procenty-w-raporcie" class="level2">
+<h2 class="anchored" data-anchor-id="co-oznaczają-procenty-w-raporcie">Co oznaczają procenty w raporcie?</h2>
+<p><strong>Postęp</strong> pokazuje, ile z pięciu pytań ma już zapisany wynik lub decyzję. Obejmuje również odłożenie i rezygnację. <strong>Opanowanie materiału</strong> to odsetek poprawnych odpowiedzi na dwa nowe pytania końcowe bez podpowiedzi. Jedna poprawna odpowiedź oznacza 50%, dwie oznaczają 100%. Pytania końcowe nie zmieniają sumy punktów za ćwiczenia.</p>
+<p>Wyniki służą samoocenie. Postępy są zapisywane lokalnie w tej przeglądarce.</p>
+<p>Raport możesz wydrukować lub zapisać jako PDF. Wybór rozdziału w spisie treści jest swobodny.</p>
 <p><a href="przyklady/sqai-lab.zip">Pobierz komplet plików do laboratoriów</a></p>
 <p><a href="./po-co.html" class="btn btn-primary">Rozpocznij pierwszą lekcję</a></p>
 
